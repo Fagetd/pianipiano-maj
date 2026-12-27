@@ -1,17 +1,19 @@
 {
-  "version": "0.0.0",
-  "code": 10,
-  "socle": 1,
+  "version": "0.1.0",
+  "code": 1010,
+  "socle": 2,
   "notes": [
-    "Première version : cours, morceaux, défis, trophées, et Presto la tortue.",
-    "Les mises à jour arrivent toutes seules."
+    "Les notes descendent vers le clavier sur ordinateur, avec la partition au-dessus.",
+    "Leçons, morceaux et réglages redessinés, avec Presto plus présente.",
+    "Rythme plus précis, et une leçon quittée reprend où tu l'avais laissée.",
+    "Le bouton de mise à jour est en haut des réglages."
   ],
   "page": {
-    "sha256": "ffabc4a2eaa7326f4b4d5dc0c012d7a3387e19aebca20fbdfa7eb2ce646c385c",
-    "signature": "nz2Djidhf9f0dJ1E3ykUk/rH+g2Pt6Xpz3jpD8NMdPdRjNHEEQJ/i0mhzX20CtfPVGECv9tAG3H7wL5CibsFNqTHPQ950H3wgeXHAS+qgEpyPSW7iVPipbJNNDs7sI//RTSuGQlSYCSJdI2WPeX48nYPmO/CW3sgFXngbV8NPB/9Ct4Ul/kPoPeqhcL3zRrRmpfmTMy2Pp8s3LdkWcn1pJEhFjFUnru7BU8iOOthxyU1DkgSz7jBqboD0XawYzJsuejm7S7vQzNBMGc0ESvxTe697+7yQ81WEVKeZxt9Dl4PmHyHfGBQgbl+CG09lnkxiV8ggXuUwiTigZ6t/BFgJQ=="
+    "sha256": "25dc92e38a873e155ba0bbdd207c50860e55cc105d67e376d30bbea73c2b6630",
+    "signature": "qe6QBoV+49rg/ffjDQKuJxxZhD/uFyW8EZe5ChWoYpzeLVuGlC0+P9H5jCQiH1pIVG28ejR4nDB8TaMEb+C5W2DmQ395H8HsLavbv6AlsI6F0gkFrs8yYKSh0nnMHadved/Z7jO2tLcfLlo7aWR0ajEamsCdtGLSTCHJkIRJyDpT8E5kifmcilv28oNeFnwzh3Ghgof0lUXMnrVSsH2sLDFPVoaZq7XLDk2ecDlUjo2SfwwRPw2aaEaTODWf45loVZvMcvq+bfzaY+bqm0keq0j9HJu2DwbsJaQgrc6y4I+eEDj3y53ii+lnqvW1dahkcuiwLsmNMuKFwiB2T3VdRg=="
   },
   "appli": {
-    "sha256": "907aa6989a35d0d3bc2bf53b029ca35de37ec9488041a84fc699a3de9ca971ed",
-    "signature": "PyH62aZ2SKGJRXyUYozzAc+9OrsgEROVUOXU9fSlmymHyC0N+IWJgmcCH9Un/9+yi+l8EyLbJtrZEA19/M8SC/e8Xl1Wg79TpqXaEli3h1u695iyROsN6rRH0/Dc30hQ07yoxDGAaseok19ZNedeBONHbZSfvHrOh5Yj1rzvjY7FnMgyatRT3A1IWhfaNUJeyTrdICXAz6hikw5+kyz6H8wTUGhrz5Iwp0c9x4EPtnRl16gCfSvTDy8ynD85zbFuGNr+EC2nYE/7wuWI7vg1C3JOEgKbz8d9MvH3IIqHKeJZtx4e5iMslxzL4reH4tfFWUjjpkjp9K5i0O0b3nGUXQ=="
+    "sha256": "edf280adc5782bbdde12858bcec2801ce80db4ba03472e8ca676a2b191bd2d76",
+    "signature": "20xpps/AOEfJEdERkacUHxjWFIS/cz4NMik2r9TyuZYpW6o+7nSC9gAM4hK70hAbcncif24GXvRAyi+72pmvS6hjY8H+A8POgyKymHT0BL8oKvWqfc2sZ4UD6jnsg5CSw/7cSEpDMfOp4VNiib6+gNfQ1zwNY2uTXkmvl1kM5NJxgufGMecXF99zcZb4FTouYodQvAMDApBH/yR11HUsr/ofxYDZuaYRFz7HHoHKt2EpCslj8cVUnTxoH9jyg8hOrPSm0yLqt6WBRNDHcXEkm53RR/FleWFrVke5MPkEuh6IplME/JacbI7CMUl/ngGxzSGN6ym4UuhZyfQqU893JQ=="
   }
 }
