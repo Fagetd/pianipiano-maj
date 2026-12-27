@@ -1,17 +1,17 @@
 {
-  "version": "1.3.0",
-  "code": 1003010,
+  "version": "1.4.0",
+  "code": 1004010,
   "socle": 8,
   "notes": [
-    "Bricolage : une liste de courses qui regroupe ce qui te manque pour tous tes travaux",
-    "Bricolage : deux nouveaux gestes, lire un niveau et visser sans abîmer"
+    "Bricolage : 4 nouveaux travaux (détecteur de fumée, pommeau entartré, douche qui se vide mal, lave-linge qui ne se vide plus)",
+    "Le partage et la copie disent toujours si ça a marché"
   ],
   "page": {
-    "sha256": "91d3e33810606883908bd6febcc5b6e10b9a74ca697ec4b73257f3a1d539ff87",
-    "signature": "fZKOwANVqTXRlUHdZzz6L8o84Kt/E0NJina6Sh+HVcmj7bT6oNrRl4l5+jcRSrnFuCeSL9PmorB5LkiYLyGiaVPVOfPO3zUZRtQR8Cx9MzYji0Rk8krZxOlx5casy8+y5BlwQdZNmhclVB+SsYBexuhCgPYOj5psKYZgCdv8GTmJVwudmnAyYLGLlXMlHQ8cY/V/NHRRdCDJkEpwWKGZP5q7w73Wk/y+USFZQ9iWQ0kUwar/EOiGMAP3qNOKghMtkvzovD4Trrbo1sC/6I8lnZGOKR1QWBIefqAteI2hXe5A7ZNN7Klui/bg3gPj2SZczzpnV5qX1SiqmMU7VwHM4A=="
+    "sha256": "fedd54e5f50f91fb4b0fed425c53257fd660be470e6e667bd5fa4ebff1d0eb06",
+    "signature": "aCxHkA4IU692ZtBcvIWeKOOnlK6Bbpp7J0t+o6O2qa630EsySLkDCkuQ3i+L5DYagU894vlvfQ5mhlZD7fti2Eq+O5zj43rWulrxafZAz/8gT5S/MN9Ay67q0mDv2hoOTDKFqQT4lwAiUxfw19DQMeZOsbpNrA+fmAmzOhpCkytKg/ZcW1WdipLUqG/O3jW64d5BleDe0kbsfmcCHbJJZ6o2j20z8wq83wXGOjj6mwrbYA0jx129vvWVr5bqd2yf1elbKLStRhl0AVA7QY7vUY+HkRA4iWakiRHp36LzpNNHwlHKNcojLkNENfmBn2+J1QRGRq1j3JaCUUdPAtRt/Q=="
   },
   "appli": {
-    "sha256": "535b21446a8c9cb7bf515359a2c2f676f7960bd9b26e2fe0d11d340ff0da3916",
-    "signature": "0Mn2R+RJkVRcvwbjCgJK1u0rz+475t3np+lpF5kNzTC0AJQgTxw0bka6vgQQkpq9qDGAQuWZdScIgp6BfQMvIibcDJ81NdwIAeexsifNxMMnV0lYjEsHT9tHqM2e0Dkhaqdi5vY20Y5e/pfgRYBwV6n+H8DW85Ts+2PcXbDBev6ojh/ussR3gDVXDDQDve4QJUfy8TPeH6uNfibJ2XHUHAllr1+Yw181lLj8MkA2BF+Ja5faVOEHdLc3FVoEc5q/951TPGH6Ln3JJYALYVaUd1AG3wmnMq65/kQ0H4N4CHQKtbnZqPUzmfyGy0WaJmrKEg5fqKXsvFPGx7Z1cMqt3g=="
+    "sha256": "9528216a07c5e34bc28e98b1ff165fa0576506cef9e72ba7c8149f298373360d",
+    "signature": "fkl0ZV97gf7uBZA8HGultJLsc2W9rurkkMIr2lMqhfVlF3XbG36MyM2TaFWXV93bnmA725CoarJr0Rrt1B3E+wiNAePTCL/vLqIhzTGs68HSCAoQqfX+b6RZ/y2lLsI1YWax/Olus+7Twg6RLP96xz/k/QfQd0vj7C8PFwBIGQb3jrhvK0L0RT9fC9eOIdMgqsrRd/NC5680IqKqBs/HDzGWsU1cNp949sdxo+bq1gzXoaFPpcwmtfqkdbBJH+BN8phtyqWxMSIhh5/qfV8C2Mdc5ZKDBKhMOD6vP1jQ82a03SF+ARUvPbCnn5T5CGIPmRzFj/gEiYHBFfWIac+IXg=="
   }
 }
