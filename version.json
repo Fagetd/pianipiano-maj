@@ -1,17 +1,18 @@
 {
-  "version": "0.5.0",
-  "code": 5010,
-  "socle": 5,
+  "version": "0.6.0",
+  "code": 6010,
+  "socle": 6,
   "notes": [
-    "Le voyage de Presto : 12 villes à découvrir, chaque point gagné est un pas",
-    "12 nouveaux morceaux, un par ville"
+    "Quatre instruments et un fond de pluie ou de café",
+    "Mode nuit et séance calme de cinq minutes",
+    "Choisis tes jours de piano : un jour de repos ne casse plus ta série"
   ],
   "page": {
-    "sha256": "234ba811d59130cc9addef1df7bbc00f576423845b4a68b9c967aa2ecd731e31",
-    "signature": "kmZl1essVmFviXrY6VXH9df0L4NOVnFKSV5lVWxYftPgjtfBYfmoqINNgMFA9GU9XNnyE7uTmtyLrJdIP5J3zm3hGkAEaU4KhTsFZ0rWJWSiX4l0FfvEdu0wYWhTHbs1Xb1Cm1NBm9LYmjTHQNeppqftGE/C6jhx8HOYyWbAMey4M5nZfLRgF3yG6frkCfIOHle77u+kpdENZ+gTukJ8ZKUfihJI9pNiqIUexwcIUiKiquoShjBtvyqD4McVqLYY3hah2/jrowrlLTXcY0fiA7tbBrDjDNwQnt3ibyB2kubG/9OJX1WPDjpec4qzCEW6l6YsyigFVX/k5KCYsc54Ww=="
+    "sha256": "32f0763a5aabba302c442e31d4d9b3af9ba6ff6732b869073c96ce700071d609",
+    "signature": "F4u43BtB5xYr9pnUx3kAMxpKhbaXTVvH21mkU1JU07r01lQ4VIQiDS/kl8Otu1QSBmua8FPZ3YPOyrQSzHkKz3m8/ir6d3Wfk47v6+QPG60Q7BVhzL1SD8yKpbG6CNpG2Bk8SSIHTFONe/8XR+otXoGs5+9ngQvE2bljOglE7/ivBpFoTDxCQa2smRcfpyID52eWP9lI6r487Xndd+/ZfROmqYSRF240RwxWEPOatBJ6yJGxBSDWVnTDO7GKEh7FeMTd6a2eDwb+DsuYOA/4/qC2QdOk8HTVJT+WVb+7mfYuvAkMjh3fXCDRMBTT9CqdHIvT1hO9TRjMwQnSEhGlKQ=="
   },
   "appli": {
-    "sha256": "7d02eaabf450a9c20e47166233b25cd052d5a81c75c1bbd5ee53e73b90e5e09e",
-    "signature": "V4uTYNBseE25TQRbj1lDQjvc225mNb8eCunYlwjZvSmZNRSQogMskbCDWogmFj6qRhmbCS8uujIZbMBc/xS3Nh5/WBtHQqysA7msnnrxrf29B0NHN59QtmlOowrpKwggABwc508gpJPxf5xRKGOD16OPqrDYFiC9LBFEB2UsusZbs87naxMlvWJ1o0fy3nbh7GEAOgjgvdlk8nRfdHrfQpAaH50n/wg8D8BIhFxXrB0YZS2/72y0Ps6UCHL3pIqzfFVlvT1JaybCR+bZtdl8iyXZqz4IkBc42XXIrbp0O1ZU1Cch51n6z6svNCfzGUS+0jtXrVnL/HyU5AhJ7OZN0Q=="
+    "sha256": "ff51f93a326cf15d088f20c89c813220de267e1ecf53bf8f51cd6e6f2781ba55",
+    "signature": "p3BbtzsxH8vMaaVhQyZcRQffkvXEOueqPllM5WubTf39bACI8kalunsIVgoXXMZfvjkKEcjwQ58aXlNc87DO4OP5LCNk2Fqk0zp8K+rMaxmUBNrmAgZ81MT6/SKjtAXsqub2F1Sxy1Hv8vmLvb1+HdowUYH84Q6rKUR9WRBjP7qeerMksqZQB+N/Dlv8iATDs7bDUC+8pbFRg29FFF/0K84IOM6n1xrAXDPpSEDMi+/exd7ntRp2+twlFEaYkQsk3BOgpO+efujDUneA1ydfw0d78aWddfLnz9ysVX6hCCZnC0iRpKUlOQsd0qM7bIhrzMH0Qvs1KzfJ+8lEGCdFxw=="
   }
 }
