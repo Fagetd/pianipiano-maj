@@ -1,17 +1,18 @@
 {
-  "version": "1.4.1",
-  "code": 1004011,
+  "version": "1.5.0",
+  "code": 1005010,
   "socle": 8,
   "notes": [
-    "L’accueil est prêt pour beaucoup plus d’applis",
-    "Textes mieux coupés sur les petits écrans"
+    "Nouvelle appli : Connectivité. Wi-Fi, pannes, câbles et arnaques",
+    "Nouvelle appli : Culture générale. Une question par jour et 30 leçons",
+    "Piano : les longs prénoms ne débordent plus"
   ],
   "page": {
-    "sha256": "2e57cfa2c27c5105f2440ebc2afbb6a71dbe33ae86c622dcd99e79818bede0cc",
-    "signature": "YVfCAiOhw4Yz9OkgRu54cSpumAi4wXEHs1oSiZUTx15nL0r8MIrjQSoxGkiEo7vp2K3R/jLoFJApOu96eCjrpOw/GG5fo9LSHZcwmBOIaMELKEwUimSzUcWlsAa6MuCBvnzFxRYIo/c5v4IpXEMlwIXt8VEpgGQRlnGZHnXccGP+7FnXh0W0S150kbTB58XY4uy0SBTaBwH/wmQm5BGTPCCpoTDcb+sZA9yuiIx7lBExx48i/mypJAMv9nImmvpOjOfyfRFrORoc7+HBTpAmy2Jvb0gjkrppeB33WiSJPluzGdb1x5HjJS8r9YYE7IXp2av6Q6A86z0fqUyXZZ6SGQ=="
+    "sha256": "8a40362d273518173076b90672bd981ac78ae787c4a6ecc5a0cc41218e5d7c73",
+    "signature": "K5uH4ooAeLVWFkRvahI06atqEfsniqLgbZErdQkLAP3smHVYDiJuIy7cXWp8EfXh0FrCIpHSZ0PvNya6xK42jrZYYDwBiW8TwLg7M6aIDYuibaVJR7E55KdtC1IDJH/DkLoXJ1B97iWsGR1b9oCHeY2l9tOzEVU2AOza96dI0aIWMWlAqVzlzowNCVvf+AmqwRcyHvEw3OcRTtBpYqtlEDiWOntnl96Kqese0H2w0BV37SZj5tr6Ia2rUNQ4/kDcYAyhNZUZQkKHfJP2541K0McU8xKl6dG308u+bCnyIx8WLnQhnVZ0jOw6ULcsO4t+HLOYqxGD+ccKK7G4EssKOQ=="
   },
   "appli": {
-    "sha256": "69190ca666787ae96a9fdb5ee6b6e378257e2af35f9cb298b7010e7eb2afe95a",
-    "signature": "SbIkdIJL5KDdg8DF+W2+H7n2scRtckLAGza3A2Zb31AgOVA4PmlHq3WqszKekag02GrKaR1q48IeK+Rrgd1Hiu4jVjEJUXGrTSV+TURfLNfUYJH7GJrgrwbdDxsHijikahHTRxoDyt/KAjTXrG6Yu5usgHXsggZa0snR1wor6jK0V7VFMf1VBNq8EEiepk8kHbfz55+qKgGdrtitweNjwrze21By9qsniXpJnUJLhGjuMeRtFFVYbuJixY5V+pHktM8p2LTZC5bnfbUW4qPeeUwsae6akb2zcDPC8X8RfqQMDXkdbxtGYTiSTEptivW99AC7Y/KVeYvZJr0hDFwNAg=="
+    "sha256": "62c9ef237f58f321434a1f3afa94815e5f033456fceb3dc850ee252043fa3a17",
+    "signature": "oZnf1owZrXBSKpLBVAQeYLdqTmUvMdpY3jOWHYuJZNQbyQGdkvNTAATg0M+ms/YS8kM5d9kAtMQw+J+xppEZsGGYYztW8jR1gU7SEljzlbpxq4qa3c7+gk9Ny+3VBA7P3KbVHTbapVXALX+uyYtMmD3xNtbu4z+DkHHAhtFYuPMKnoq8HM3eG/PsLM2bMUlaegU1rnMAO6K8jL4VlO/EmbG1FLxuhi79CyaCObbmf2LrfdVNyYdNr3y5IyxdoFXa4mpxVdhtRBLFOvIkZPn50aLApMgWK3eLfRO9WI2HyX4IgE/kmPu4wpXlbo+zXbaVXQ3DrFDUqRk1Y3eLw682GA=="
   }
 }
