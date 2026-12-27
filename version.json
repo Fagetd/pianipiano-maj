@@ -1,17 +1,17 @@
 {
-  "version": "1.10.0",
-  "code": 1010010,
+  "version": "1.10.1",
+  "code": 1010011,
   "socle": 8,
   "notes": [
-    "Électricité : que faire quand le compteur a tout coupé.",
-    "Une leçon pour repérer une prise dangereuse."
+    "Bricolage : couper l’eau avec un vieux volant rond.",
+    "Couper le courant des prises sans se fier à une lampe éteinte."
   ],
   "page": {
-    "sha256": "e3c5f26c80a876ebcb88425de32ecc5610d3493a1385ff04d266d259dd94bffb",
-    "signature": "wxne5fmg1C4/kCHRZB8Z+Td4wqH3huuCIkaw5zEAmcjF8dZdagpZyV/S5KmhsaUxKtLZdulep1ff/KEh1BIfyHTB2pJrKpu/CXZ+P0wySAT2FZhJ0/LLty9kj6GkNK1kNI4JE2a50eORXi35vrMY+1YD9mAg9wrVs+bi1T7CR4kxjbaEwSrmr2toz6TW1d/Tacl4JaCUZR5wogvUw7lm7HuMZ09Xlh/JB9UjOLB3yr87nLaWu8xNRmXvmhb2yKiw60DY9apKe0I6QFgfUc7vIAXcfRvOyzbBpJG0/EO5iHRzdaZHhgteqb1bpO6FH9W7qPSpV5btRRGhGip5Q9B4fg=="
+    "sha256": "b23c5e2e3b3537d48cfa0b7c6e0ea6c59179f00e5dd7f4dffbdccff715ca9695",
+    "signature": "iPv5CKm3XV0Wh0WVeJbNE4EnuxmcZEk66cIPp1A/3JH+k6njK0uDEnHg47y8SkanNtjC+OyHbtkLprTXkB3KI+fE2Fvbvdi1Tjq9+s8S0AJwE7ajQjEt+/0LgN7VVroOlG0M0Tqvq+WyD0TiqanYvzGZrAFatwpTUJbrbS0xXssFqz2mdo6FBKcWTFG235YyJ2lMQ88ZWHXZsMYoxVW7Doqkfp+uyEnhfqJ4DlLCAimwhPzQDZMIPrrmCjrLTW/0CZnpwPKSUtQWrWF6FEJfPUqV+1333p1alHxRhiNnwNsQWLq4okTSl6Od6odqrEtJubniEWyGSTyr+Zm4sLfIOg=="
   },
   "appli": {
-    "sha256": "8aaf0f1bc82116d665cfcc8eb5b2fa20388054e2f3d26e25877fe88865a99ae5",
-    "signature": "DzyGbJ73N3pbGMQrSXQFWBBkRJjOBcHxpOXqBmCuLYtIws++Lje9/fYN13pYU1YJqqhiYotqQx1fy6+ZLPasXa++lyJGX2GeimLVR7z6sch/yiTeG5Zw5nCb7TdXAsVPdFrE/M/BmOk49MqEwdn/nAxuEbhVUVwwnL+RqRZjgLp/yOXAK1vF9cgHE5nszdbBwjU1+stvwl5TBrEekFS34O9DmwTiU8XST5K21bK6ODZuV6Fso1H/cPORfFijfysWtkfNHeHHhjdXi88YX8ImIGyC7a0TksgLwjkzIEyKObVpjQ1xr+uA8OR7GSxuzTqo5vcQNq0fagigYEbDmfQEwA=="
+    "sha256": "53f7a2a13fdc503ec130b9cedae3a23cb56988aa2627f807e0ac7cf4a4175ffc",
+    "signature": "Mmi7TCX7HDKrOxNCug30FSZjgz2Akz2PPLWyegMEVmYoE59VifMxML3GNi0+xFP3q1m2h+40/bzUQi8EaZ3r9f0aOqLWn5UnQ0JLTuH7hGjKJ/q33Ky8KydMTM1uNsoZndiGd1rQKMth/KKbwf4bvAQGWTRvZxtTXzlzgxVqqvllV5Ndhrq5bNrEeFlWTLlH7AnNkjir7mKiYA7osqMwX61AR5/iRzRo57zoL2lS1PNlDCkMHG5MyRIVj2xJOjJsS3n0kWxMuDz/UgN4tjg1TKaZIT0lEmstGOaUL57/CsvmcMJCGQLtoXuXMloT5G+xq4Tuj/jPzh8eaq9YZan31A=="
   }
 }
