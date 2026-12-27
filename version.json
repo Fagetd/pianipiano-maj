@@ -1,16 +1,20 @@
 {
-  "version": "1.11.0",
-  "code": 1011010,
+  "version": "1.12.0",
+  "code": 1012010,
   "socle": 8,
   "notes": [
-    "La recherche comprend les mots de tous les jours : « prise chaude », « plus d’eau chaude », « wifi lent »."
+    "Plomberie et électricité : 10 nouvelles fiches et leçons, et des consignes plus sûres.",
+    "Premiers secours : tout comparé aux recommandations officielles de juillet 2026, 5 leçons et un guide en plus.",
+    "Culture générale : 25 leçons de plus, du logement à la fin de vie.",
+    "Connectivité et esprit critique : opérateur, répéteur, clés d’accès, photos truquées, publicités cachées.",
+    "Recherche : en cas d’urgence, le guide à suivre sort en premier."
   ],
   "page": {
-    "sha256": "fe03384f2d2d0b4dfcc7016f5be8eea6780c9b1e46b9eaad1ea1e7b220555b86",
-    "signature": "FfLsJEK2V8hrRiA6O8zAQfdAdohLdkPkvlImJqyBtmFSrmwkfQcFDr8uIXEWxm/P078D1B+PqiKMmVlqbatEPYZLre1l57e3XoKSgGelBg8bomZaaN2ijbnN8IREDBX2yw3xtpzx92EXFKPGuL4R65HOanOuIiJ3Y4L3lkWev32dk62Yi/hK8XLCFH2WKI+FATiCVMCWs8b57MPVM8pWDrnAC4RgqGg64zbN/veRyfTG8HiYPiK1DRqnI5DEM0J0vHatoFjvGLVppuISIyo1SI1t7ox79QeI7/kSBxfrEOYVTfcAI4ak4hpcTWfRb0QlY6JD6/lU4GKeaa9d7/NxoA=="
+    "sha256": "b0cf5993e68d84516dca3e10f2fdf03a1e20e072760bc15ed3c46e8263f2f21c",
+    "signature": "KmdWlHC7gqotoiYBk1ANj8KsgjhCWHnDhCw2o1fYQ6Xd3ES2/qjXOJxeTJqewy6jiWocRbwMI1gTdqMVIDg+kY83hnrghb1QZztj9F1UP4NdXPWTyw0M41k/l2B5w0X5WFDvCN060gADcZd/klf9zaoG0+3Mou5VKWsVaI7DW6lN+H5TDCqt4q8/ffd6b2z2lSeShHcGwvy/beuZoXdzYZi5B2H3ehIfyVHQmJdYGch41rGEw5NU1Af1Bgj3XFitIp9rZAT7/8nBX7U5j3dn9EYgQusKBE51hXMZp2ux1N6F0WT35eugCBpYbr/CR7qEzPHUIidEcsMk170DXPxgTA=="
   },
   "appli": {
-    "sha256": "d0a5b36c993c200c93deef994a03d90a040d4c05fec98abe4614630d5001d6f2",
-    "signature": "sHmD5f0MjoBGQa7NWCkluel9kQQdtIort48RmVzOT4vW1XzC15JVmVAHbbTL9AyFDKqwd5UrqlixUMgLLdupd7fnUD++/uGt0lCcOI2PYGuw1zALrHu2q9o/kHHMZLmXzVcEMgG5ooi8eB8eoENijDvT0ev6dbE6zMOkvuH2U1KJerRQWL7lRT19oloOiYkPQ4TMOvuH2haYa7xUc9pASK4H/RQ1PNSYSYhk2B0UI4cH+MkU72Pf15WON2VGtqng1Bpflqr3gmQVAKWSeOm4OayUWkLRjHQf38ZYlbqE1Qm14Eef/eBhvDW4dS580EFkZFTMrzw/a1hDfrAgOjpZxA=="
+    "sha256": "57bb6809881c96ba1e0e95cbf82e8a7b19d23b9a8fbfd4a91ab7f99e1a6a0337",
+    "signature": "zc8QCIPwNYPgOuz/yMaRnNHnFzCU0DkOCYjtfC3m4m3NSboLLLR6ljjwgxjt3OgWMvbS/YX/JT2n9zM6m+6GAiTs38+vc06YkwC2sCKXGyvNDexL1BkseHNoK0YmUuebS6nQXgjFs5P0dZYq3MtAIsq2AQULjVuyHcjZ2uEKiLOOlKM1J2+39rnW+skvb/FzW7xr7ckSVBXZwNIMHjmbj4vxatXoNwLQszIgi3vZuVJKgER2zMaJs0DZNqxEmcc+jPgNNLqhRJxq2V1HyH6hKbr6HDt9/Kv01mmHItcl6UrzfcbsfouxN1VaDzFDjQhZJLY3By9Bvl2rwc+vm8WOWw=="
   }
 }
