@@ -1,17 +1,16 @@
 {
-  "version": "0.7.0",
-  "code": 7010,
+  "version": "0.8.0",
+  "code": 8010,
   "socle": 6,
   "notes": [
-    "Les bons doigts : une main animée te montre les gestes difficiles avant de jouer",
-    "Ta courbe de progrès : ce que tu ne savais pas faire et que tu réussis maintenant"
+    "Débloque-moi : après trois fautes au même endroit, Presto isole ces notes et te les fait jouer lentement"
   ],
   "page": {
-    "sha256": "6dd321eb98de14b2179e9ecc0c52089ae7408d44f8e0521143731bb68efa3486",
-    "signature": "oRKinKN5mBFoHjT3D/l3Pej91+oPqqGlD5VhMJ+VpzQevQi7DXoCthicnMgkhpiMJCTJ/WFwBlSMXwnUW0zXkuCAAeTypd1HpGd+NI1TuzLqoiYwXrEKIRrmrc/0w2VpL8/ZAmvLm5PLvQCS+w5TBCqVNq/Bp1cy9gMV6V8EkTjmO8s9RzA24ipQcJndDAIahEq3I8iSloM8Cr63bNIprMAKzcEx9jy5AOnoX30Xw1+3A6UVtmeDcghJBc1Zv+BZyXzyE77cK7rq80NPMTOrGsNlKsxtcDpZsrNhMtwzK74PGvBa3WofT7ONIoYTR6mTPMaRQ/D/i1nf1un8DhvGFg=="
+    "sha256": "d141ebc22db348b7bcad0f604cd41f514144018e010e8a097847a672933ecb5e",
+    "signature": "iG7oluIIg3RNR64dds/mysn7J6FGs7LSPio+enUnRodao1WsU68UVJYe7yhY4xTJ0oiaEn74iNVVqEVI7dUtk8n+MIakgrnOj2fy7u3MnSHGCjNW9NWdkHeNy/6NwQKryLZx73yfmqdyY57Pw4zKl3mb9549xAIkX4Oht+vyDhhdcqK8VvGCDdZ5dDp2RDKeVPZ67kMFr2i7QRtYmcPKqHkFiMfZox/O+zPrx14lOBlvRF4ru2eifM1+Pjzg/S30O2ZYJzu1LjStBsOp9tEpncWmiGbLDlaZE7EyY167JMlCWe/iwFFcdasJqYbSLS3Y8V6WZnmEo2HxKCWnvs0JrA=="
   },
   "appli": {
-    "sha256": "0bc321b608550f2e4ab07de7053c87b5a2e79f1230f6633d45e491bbdda1ed6e",
-    "signature": "MevsRNAyQpVqVPeMa2bg3ZpgQ9wu5mJZ69e5Nz6BMW/+2+IvHmp6zasHOCBU6G7X3KMFQBM/OE1Z2cfIbQFloVxXSVyrp6StrcYxH+7DIHmYYOhZRRqFYTnD9VgHlw/Qj0aktWe4bM5Z0rLi1m8I5eX3vwBBr+qXRp/sSS6/0ADa30h+jOxsPQR5G+1isyCfvD19NNcLXY04gDeI52JxvqJElFLtYrVfQfXcw9HVivHXMQs2eBY/2Z8AhcmK/LM614a01DPMVzy7i4Qnbz7KUXtg/CjZhJz8B2zUidjmDbkt7OqffH2GwApTk+O4tpeIia6H9JNnztOPZESV+l3raQ=="
+    "sha256": "625542be19d1eb643bf0b7ab56a6be3c15dae79a31818558baa44d592a9bd60b",
+    "signature": "jGEU254NqQnQEiWgk+4Z7Sy193vozNJ0ULVe8Ukc7rUPRH5f+QxFGZEaWQ0eRS9XObX5p4/ggQOgUN6zq2UnlIPMi+2Fh6rmTjzQILunm0Ei0V+g3GayGCtH/H7E9402CYdkmv0vEEf5os+x92EfaqCYndGgw83B0j6TjSJ4z1EwBEfyocTCqjsUbM+oLAndJE5p3xc0O4QCgGovwc1+85nkprgBnGgD4vNcnuwfk6zeicloZV7JWXyP4TiHjOBd9k2rgfj8U1S5lP3XejzW5fyadRKRn+pORmq6EXBHxXOrK1+xCQh3KMOLVIu49o772bFF+B0NBpneGRUZM9QDEg=="
   }
 }
