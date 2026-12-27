@@ -1,17 +1,18 @@
 {
-  "version": "1.6.0",
-  "code": 1006010,
+  "version": "1.7.0",
+  "code": 1007010,
   "socle": 8,
   "notes": [
-    "Bricolage : plomberie et électricité de base, avec 6 leçons et 9 travaux guidés.",
-    "Le piano est en pause en attendant ton clavier. Tu peux le reprendre dans les réglages."
+    "Nouveau : Premiers secours, avec 19 leçons dessinées et un onglet Urgence qui guide geste par geste.",
+    "Nouveau : Esprit critique et IA, pour repérer le faux et bien se servir d’une IA.",
+    "Deux boutons Urgence sur l’accueil."
   ],
   "page": {
-    "sha256": "cb8593f823ca9cb9f8257f459b35ed99bd50050d1fd7206c8b9316c46025c855",
-    "signature": "yuJzjl2IP4EdiLXqXtPnBxyvCllcwk0CtstHYKQd0VB+GwFGENmgHiX5v1JA61+50geWsVQCuYNs9tKG7YbSxOelTo447QIiBPnKuFe25v4LtDgEyybHVu0geDPP+4KaAUESYzhUN6YtnMhTkFa82cLVwd48h102aM/InY0kxRCDJo9dAwM/TlXxj6+IyKpj/PeOVIQ7vBDONtjxV883BFW1Ki3kofWAe1w+40JNV0VwS6XCfr1Nzz1coxvPT/f1UGrWXbMBfZZKLCT4kGFI9n6qvKaSy/NxdH1j/DbgwPDUu+25DxMEZrtYc+0iu1m8Axy6bLf3unavnGAHSNFLDA=="
+    "sha256": "f5aec0038a58155f05bc8440aef06e372f53e9828d19c7e9c982696aa06f4528",
+    "signature": "KrmgVuL/kWNh9w6o6zKYd2rTw/l6mYyY3gqRllbaMPZxYmIvk2AIeGEhPWR7WvP0JtHI0GzktXRkulU3WeUsOafOsAdOGgyxe2fMbcrlW8/bIHm0XqCPrktY2av/cw+flClnGK0yCxL1rQX0O8EWBvZpCeD9MPklIlgDoN7OsCKDX+wywZmP5u67WxRck7GBXya0ryxjWVk9ezAs4ODzUkV3JvQXD6e42H4qdk9x4DVv7Cvz8vXis0JDvqu7xYHDlzprqVrNokvkTJOejpgt5vhmjfCwkip6X4UGoLn7x4Qd0Wp4YvnyrxqnRmCe/9eRj69PrnKdqDpNg0qaDO4bsg=="
   },
   "appli": {
-    "sha256": "7fcea74448d41457b94723cd07878d33082b9a60ce99d85d5fe670a8a43751a4",
-    "signature": "NLieBcYnjOE8EfIAye0GBMHEElLsM9OgFjr2aBlB3JdWxmyilM5F3V+m3e1O9HO2uC8x3hAC8lHnqC8cA/QuE48twi9Od/vRqwcrrGTnpYKRawIzKQXCv9DU1ntAPkdOaphcix1z6+of/ZlHGYAZm0vv2BuMOywKu485JdC7FKHjedkwwm6LS1j/UivYGXjuIKvATYqDwFJtvAVT12LBP/IxgMzN/Z89pn/SaOZok+ej+JE7PcPNWW4ilSqKeQujilDM9uLSZjlYNQUaqbgCZZtRUVlgAqMHSHYTSLGxDmRfvdkSzB1cFezRSLglKpEtltfiniMJt/YPeY0TzjERiw=="
+    "sha256": "fe69b66d199c7456fa2337e12da21103bf7687a6bcbeb557315c23c6ef082dde",
+    "signature": "Qzhic+VOehtefvv4gmxo8s1RjUnUv6bZi4bemAiNd25YR0HEpRFYA7RwKZbLmdvL3jmB1oxquz2OZIHzO3Gnk4uO6kHzO3uPjKPLNR98ecKAohDheqXRh7vk0M9helWGkst4W+BlvIyMJRwkfDjftCojuy4plqi5p/W4YLewLW9EKEh9wR6ECqlnp5SAB0uaDg1FU9c7cc14JB/iolNazvxTK7jOdYEHqfar6k3jKaXfpBp3CtVOXFK4gFB0MmOWcNw323ccxGMmeGZINE/H2GILOiLmFMy1fBeXVIUOaxiFStJciRILXUuSUgJezzKJjZZEMgh0591gzXo8WWjF/w=="
   }
 }
