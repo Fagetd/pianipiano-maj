@@ -1,18 +1,17 @@
 {
-  "version": "1.7.0",
-  "code": 1007010,
+  "version": "1.8.0",
+  "code": 1008010,
   "socle": 8,
   "notes": [
-    "Nouveau : Premiers secours, avec 19 leçons dessinées et un onglet Urgence qui guide geste par geste.",
-    "Nouveau : Esprit critique et IA, pour repérer le faux et bien se servir d’une IA.",
-    "Deux boutons Urgence sur l’accueil."
+    "Bricolage : des parcours Plomberie et Électricité, du plus simple au plus délicat.",
+    "Avant un travail délicat, les leçons utiles sont proposées."
   ],
   "page": {
-    "sha256": "f5aec0038a58155f05bc8440aef06e372f53e9828d19c7e9c982696aa06f4528",
-    "signature": "KrmgVuL/kWNh9w6o6zKYd2rTw/l6mYyY3gqRllbaMPZxYmIvk2AIeGEhPWR7WvP0JtHI0GzktXRkulU3WeUsOafOsAdOGgyxe2fMbcrlW8/bIHm0XqCPrktY2av/cw+flClnGK0yCxL1rQX0O8EWBvZpCeD9MPklIlgDoN7OsCKDX+wywZmP5u67WxRck7GBXya0ryxjWVk9ezAs4ODzUkV3JvQXD6e42H4qdk9x4DVv7Cvz8vXis0JDvqu7xYHDlzprqVrNokvkTJOejpgt5vhmjfCwkip6X4UGoLn7x4Qd0Wp4YvnyrxqnRmCe/9eRj69PrnKdqDpNg0qaDO4bsg=="
+    "sha256": "7f3ea99cf12468a09a0f4f48ad949b0ea06360f2d6e2e8e63bb35936911cfc3c",
+    "signature": "Zm1OU9I4LPPdTf45vNVqs//eamFAwY9IwX4y/ZafDnBT/Os4gYPsgZiiuIoXCNM964dc2OD7p3rY+OA2hv9i5C62cki0RRn482wRWF5+9OStrp8qYV7oUvTNcBwHeq4OSvLS6m2BGpPvmOvf1rIRUZkVnj9GF8L0GTn1DnwiRPdV0p1xz2yHHmNwBo5R9W6i5pvI8IEm0nBBn9XOGo/Jt9I48OMlplOeJxzYteXnfW0QOGH/QoOzZ15rgarSPMNtOgvn6kdXLi2YwbMIree18X0XQnRJ5E1VTwNE6T3Fnl1J89tcBftVCnYb7iULpV95g7oBIGFb6dnc58IXftwzJg=="
   },
   "appli": {
-    "sha256": "fe69b66d199c7456fa2337e12da21103bf7687a6bcbeb557315c23c6ef082dde",
-    "signature": "Qzhic+VOehtefvv4gmxo8s1RjUnUv6bZi4bemAiNd25YR0HEpRFYA7RwKZbLmdvL3jmB1oxquz2OZIHzO3Gnk4uO6kHzO3uPjKPLNR98ecKAohDheqXRh7vk0M9helWGkst4W+BlvIyMJRwkfDjftCojuy4plqi5p/W4YLewLW9EKEh9wR6ECqlnp5SAB0uaDg1FU9c7cc14JB/iolNazvxTK7jOdYEHqfar6k3jKaXfpBp3CtVOXFK4gFB0MmOWcNw323ccxGMmeGZINE/H2GILOiLmFMy1fBeXVIUOaxiFStJciRILXUuSUgJezzKJjZZEMgh0591gzXo8WWjF/w=="
+    "sha256": "e1680aab927632ef3945851153e7ce987d2efed057bd80e6db08905d0b3a13b1",
+    "signature": "unpUfPUDwYf1unCz3WeFLn3F6/NQD6nZJp21JhLZ0bQ66ExQPME+kCT/IBQHk1tzqTtTZc3mJZ9bNiFIaQUTuiGxpyT/BVbnUuFX1GM9lkuocvnbdunGOsXq7nGfoPl4o/8VjCCwFZSbhCOBS4H0EdB0wiz1bXVji6mfOuYy2kxi15F0TuhlmU8xpBTf+IlT/L8G1YiBaI4La+0swSrh1zZPGn2mfVbHH64st7X0AqyA+FCbOJZEXTuev4rIwa85OXY8tREOLRVvSrcsgPxFznzMj9A/G8xrKZmor+Vim9yxaEqnz1CBySQuMM+ZhkTYK3bIsSADyDHrHDfl+GYvEw=="
   }
 }
