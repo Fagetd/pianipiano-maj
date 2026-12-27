@@ -1,17 +1,17 @@
 {
-  "version": "1.9.0",
-  "code": 1009010,
+  "version": "1.10.0",
+  "code": 1010010,
   "socle": 8,
   "notes": [
-    "Plomberie : robinet qui coule mal, fuite cachée, abattant des toilettes.",
-    "Premiers secours : une question du jour sur le coup de chaud."
+    "Électricité : que faire quand le compteur a tout coupé.",
+    "Une leçon pour repérer une prise dangereuse."
   ],
   "page": {
-    "sha256": "385614629911dd927425f114e17d55aafdc76ade50ab8660f9c6eb44cd5d1c66",
-    "signature": "BSacqFAYZjBJzZ8TA3KwL5U+HqVAUZ4jpquILV8TgwkGPCkZy9SqQtOkx8i18Qiqp0ZFu0T5tQP34Vfh1fKDsP5tuiKTcben1Dz/4Hl0lnATHttuI0+xxOSKuQvvdkOtpQCzlrshHmxvDUK1MQq4is3fRJ4yCJW5jJyMRD1VI/a1Tg6AiBsUrMa1WTAn0/8EtfQzmt/Uvi3owrwRkDZmnk9Y1cVZqS60lCQxBNukhfSDfeDrXOhKhwHsQ5eAmPRHV6SeWE9D1wL2iE4rWj2ShO9U/h0XVGgVRTMLOxBwihEbaVIoVOEFKZZ8w5c4ku55Kri44h4S1l8xFWzbfws9bg=="
+    "sha256": "e3c5f26c80a876ebcb88425de32ecc5610d3493a1385ff04d266d259dd94bffb",
+    "signature": "wxne5fmg1C4/kCHRZB8Z+Td4wqH3huuCIkaw5zEAmcjF8dZdagpZyV/S5KmhsaUxKtLZdulep1ff/KEh1BIfyHTB2pJrKpu/CXZ+P0wySAT2FZhJ0/LLty9kj6GkNK1kNI4JE2a50eORXi35vrMY+1YD9mAg9wrVs+bi1T7CR4kxjbaEwSrmr2toz6TW1d/Tacl4JaCUZR5wogvUw7lm7HuMZ09Xlh/JB9UjOLB3yr87nLaWu8xNRmXvmhb2yKiw60DY9apKe0I6QFgfUc7vIAXcfRvOyzbBpJG0/EO5iHRzdaZHhgteqb1bpO6FH9W7qPSpV5btRRGhGip5Q9B4fg=="
   },
   "appli": {
-    "sha256": "88e529b9facb73e469bada8355a6cb39ce3ec83cd9ce2b1c69d65d860adadf29",
-    "signature": "DLf1q6NzrG59s7Lv8aJANP1MZjyVZNznAF3Yfv25pesMdVT60XA+E6fGmyu4ut+gKk79bbrzr6lFYSD8eiWpH4QuP9GQMUhH51EqECdrhoKOKXgpSLqG2LI9BXhW3bNF01a0ewH86hFIttZxEqyv5zTN4Oq+QW8n23CG3TFPzxGYCFezgz27ZnUXFd47+95/57SK/okPjNGaPv0FUx0hLf7S78l8rAa7tGShDg4ssRHtEf/dcL0kAq91uZLjdIonf+0/Ii4NlOlsGLZKH3vWgcSUPwMIKGLnNN3+FT+atNsEINfgffltelqeem1yehb21eSlz+vitntJNYstnlH2vw=="
+    "sha256": "8aaf0f1bc82116d665cfcc8eb5b2fa20388054e2f3d26e25877fe88865a99ae5",
+    "signature": "DzyGbJ73N3pbGMQrSXQFWBBkRJjOBcHxpOXqBmCuLYtIws++Lje9/fYN13pYU1YJqqhiYotqQx1fy6+ZLPasXa++lyJGX2GeimLVR7z6sch/yiTeG5Zw5nCb7TdXAsVPdFrE/M/BmOk49MqEwdn/nAxuEbhVUVwwnL+RqRZjgLp/yOXAK1vF9cgHE5nszdbBwjU1+stvwl5TBrEekFS34O9DmwTiU8XST5K21bK6ODZuV6Fso1H/cPORfFijfysWtkfNHeHHhjdXi88YX8ImIGyC7a0TksgLwjkzIEyKObVpjQ1xr+uA8OR7GSxuzTqo5vcQNq0fagigYEbDmfQEwA=="
   }
 }
