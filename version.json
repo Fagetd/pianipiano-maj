@@ -1,17 +1,17 @@
 {
-  "version": "1.4.0",
-  "code": 1004010,
+  "version": "1.4.1",
+  "code": 1004011,
   "socle": 8,
   "notes": [
-    "Bricolage : 4 nouveaux travaux (détecteur de fumée, pommeau entartré, douche qui se vide mal, lave-linge qui ne se vide plus)",
-    "Le partage et la copie disent toujours si ça a marché"
+    "L’accueil est prêt pour beaucoup plus d’applis",
+    "Textes mieux coupés sur les petits écrans"
   ],
   "page": {
-    "sha256": "fedd54e5f50f91fb4b0fed425c53257fd660be470e6e667bd5fa4ebff1d0eb06",
-    "signature": "aCxHkA4IU692ZtBcvIWeKOOnlK6Bbpp7J0t+o6O2qa630EsySLkDCkuQ3i+L5DYagU894vlvfQ5mhlZD7fti2Eq+O5zj43rWulrxafZAz/8gT5S/MN9Ay67q0mDv2hoOTDKFqQT4lwAiUxfw19DQMeZOsbpNrA+fmAmzOhpCkytKg/ZcW1WdipLUqG/O3jW64d5BleDe0kbsfmcCHbJJZ6o2j20z8wq83wXGOjj6mwrbYA0jx129vvWVr5bqd2yf1elbKLStRhl0AVA7QY7vUY+HkRA4iWakiRHp36LzpNNHwlHKNcojLkNENfmBn2+J1QRGRq1j3JaCUUdPAtRt/Q=="
+    "sha256": "2e57cfa2c27c5105f2440ebc2afbb6a71dbe33ae86c622dcd99e79818bede0cc",
+    "signature": "YVfCAiOhw4Yz9OkgRu54cSpumAi4wXEHs1oSiZUTx15nL0r8MIrjQSoxGkiEo7vp2K3R/jLoFJApOu96eCjrpOw/GG5fo9LSHZcwmBOIaMELKEwUimSzUcWlsAa6MuCBvnzFxRYIo/c5v4IpXEMlwIXt8VEpgGQRlnGZHnXccGP+7FnXh0W0S150kbTB58XY4uy0SBTaBwH/wmQm5BGTPCCpoTDcb+sZA9yuiIx7lBExx48i/mypJAMv9nImmvpOjOfyfRFrORoc7+HBTpAmy2Jvb0gjkrppeB33WiSJPluzGdb1x5HjJS8r9YYE7IXp2av6Q6A86z0fqUyXZZ6SGQ=="
   },
   "appli": {
-    "sha256": "9528216a07c5e34bc28e98b1ff165fa0576506cef9e72ba7c8149f298373360d",
-    "signature": "fkl0ZV97gf7uBZA8HGultJLsc2W9rurkkMIr2lMqhfVlF3XbG36MyM2TaFWXV93bnmA725CoarJr0Rrt1B3E+wiNAePTCL/vLqIhzTGs68HSCAoQqfX+b6RZ/y2lLsI1YWax/Olus+7Twg6RLP96xz/k/QfQd0vj7C8PFwBIGQb3jrhvK0L0RT9fC9eOIdMgqsrRd/NC5680IqKqBs/HDzGWsU1cNp949sdxo+bq1gzXoaFPpcwmtfqkdbBJH+BN8phtyqWxMSIhh5/qfV8C2Mdc5ZKDBKhMOD6vP1jQ82a03SF+ARUvPbCnn5T5CGIPmRzFj/gEiYHBFfWIac+IXg=="
+    "sha256": "69190ca666787ae96a9fdb5ee6b6e378257e2af35f9cb298b7010e7eb2afe95a",
+    "signature": "SbIkdIJL5KDdg8DF+W2+H7n2scRtckLAGza3A2Zb31AgOVA4PmlHq3WqszKekag02GrKaR1q48IeK+Rrgd1Hiu4jVjEJUXGrTSV+TURfLNfUYJH7GJrgrwbdDxsHijikahHTRxoDyt/KAjTXrG6Yu5usgHXsggZa0snR1wor6jK0V7VFMf1VBNq8EEiepk8kHbfz55+qKgGdrtitweNjwrze21By9qsniXpJnUJLhGjuMeRtFFVYbuJixY5V+pHktM8p2LTZC5bnfbUW4qPeeUwsae6akb2zcDPC8X8RfqQMDXkdbxtGYTiSTEptivW99AC7Y/KVeYvZJr0hDFwNAg=="
   }
 }
