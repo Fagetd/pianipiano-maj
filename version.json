@@ -1,17 +1,17 @@
 {
-  "version": "1.1.0",
-  "code": 1001010,
+  "version": "1.2.0",
+  "code": 1002010,
   "socle": 8,
   "notes": [
-    "Bricolage : 6 nouveaux travaux (ampoule, radiateur froid, toilettes bouchées, courant d’air, poignée, ventilation)",
-    "Accueil : de meilleures idées selon le temps que tu as, et une recherche plus lisible en paysage"
+    "Bricolage : un carnet pour chaque pièce (mur, peinture, ampoule, mesures)",
+    "Bricolage : une page Urgence pour l’eau, le courant et le gaz"
   ],
   "page": {
-    "sha256": "cdce340b4940b9c7708adbcbe05b2397b486b332dd7d0c1c96c54016325cd3ac",
-    "signature": "lxAdiE7L2f4DOmOJxFFO7BGWO0OO8x4x+OYGkznZ4tSh9DpG9pppvKJxzbdva7Nx45RY5lzcVBe1cEqZ0D2e+308QF+ebxvj4ukeojTP3GIwWeaS7TKebNT0SdxDSVhSAoIQ1gC+29M5BsZwKpaCkX8cKufsqBm7Lan6TH8FnuDEULCdnWMFLtqLwUUT5KUk/wGJdaVBwdfH87vQG1VVoS0/L+0kfe4g/ndzYhFQlmkf/MSJgZN0WDN36115bhWX+Kq+TU6UA6u+z+1hSFTgRXLOzcjn1bRv7vyRpWBPQkCOyt5Gx10jC5m6zJxICWeSDNcEU+vptcbLj0T8E5po+A=="
+    "sha256": "22701e2c98f3b651070f3a20a8a75eabf36c6fd6d0cad282d2ddd756dd72df25",
+    "signature": "GncN0/HuxqVz+vT3KuorpGKW/pOXXJWH5NrWPBSBOPLIfy+Fv1o77N9DNvQN31KZxrE8WO+3dwUlQ45VJpxR0urp4VmTsWPQm7WGHeax8qUBv6+cnNB6dJDc+3FBURM3TvLhYTsMKXFhBLbbYQnqb0FJjz+BN7uy0weAqh0LeCVgn3Kfee1PfomQBgR5hVNIqJ3epmXhmoSsVetyAUOcB6BuC/xbICf14ML3bswpNaITEVBB7dLLA+Kxfo05amha55FyXD+yljLPdK0ES5kAVwPWfy9l0gKD8zwbf3z0nDDXrR+nxwkkWegJdfXn2EgsnfVOs7k7+jIFrQ5tkOnSPA=="
   },
   "appli": {
-    "sha256": "7ac219346a747f6525ed517d58e7fb32f902561556fae320f6b472c05ddd80b7",
-    "signature": "fba/x6scYPPtlfEckEuT1z3bgqQb/Na6KkBig1E6ZDRVby+eOEO21aam11di0ASV0GJZw+zgBhadJgn982/lHc8csryOBxGrLMK43SRybjOyt4gm20T/NsEkh2ynyaE11CMZ20JByb5G4mDFNi4fwkS/G1nbPZKQUflLpZHsbqTwnOCMaS1sW7beCa9yBXG83v2bNWJyQTj6zzj4uOc0GzasgmMnOrYtgG/QV5JWcC4WI51tYu4AY9mi3cSTwfo0YVG1YVC7yJayokSNTIM3lOVNl0obSf1PBdt91WiVsmkciqMtSnHsJuNKeXbOfCoUApfZ9bnPBUP/cAeKKYK3PA=="
+    "sha256": "d41a19aeffa46cbf2d1474921964e18ab88fa59a48a46d5eb1c6d5507f726858",
+    "signature": "pJ96W3NsQkk6u5k0LgcVPlUUH0SgliTxJaGw8Vu7Y+y517YukaVGHB9jMAJxlch1L3DSvtAoCMNi6Qzl7yWG3WeezL0ArxDHotb4/0HY6aTQIfdFNbwTy14XPxYm6uz3E0mSnzxarRzXw8HxfgW62Qkfs+X0X2CcdLjzPU1MurLwaAY8ZNa/QHVAdnVNVZu0m//gAr7U7SlO5X4RpTYLS0RuVsCN3S9bh2I4FJJGYjBKx0kzv8XT8o5+0svNrcnCx7kL4Xb1QihOm8HTA0Iwnf2KUGP3VnvgwZOLL0ZZwQBt4Gi6xQVUp5fHUaVSd5DOBn4V1t1FaFs/qVhT7R4trg=="
   }
 }
