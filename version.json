@@ -1,16 +1,18 @@
 {
-  "version": "0.8.0",
-  "code": 8010,
-  "socle": 6,
+  "version": "1.0.0",
+  "code": 1000010,
+  "socle": 8,
   "notes": [
-    "Débloque-moi : après trois fautes au même endroit, Presto isole ces notes et te les fait jouer lentement"
+    "Toutes tes applis au même endroit : le piano, le bricolage, et les prochaines",
+    "Dis combien de temps tu as, et choisis parmi des idées",
+    "Une recherche dans toutes les applis, et une seule sauvegarde"
   ],
   "page": {
-    "sha256": "d141ebc22db348b7bcad0f604cd41f514144018e010e8a097847a672933ecb5e",
-    "signature": "iG7oluIIg3RNR64dds/mysn7J6FGs7LSPio+enUnRodao1WsU68UVJYe7yhY4xTJ0oiaEn74iNVVqEVI7dUtk8n+MIakgrnOj2fy7u3MnSHGCjNW9NWdkHeNy/6NwQKryLZx73yfmqdyY57Pw4zKl3mb9549xAIkX4Oht+vyDhhdcqK8VvGCDdZ5dDp2RDKeVPZ67kMFr2i7QRtYmcPKqHkFiMfZox/O+zPrx14lOBlvRF4ru2eifM1+Pjzg/S30O2ZYJzu1LjStBsOp9tEpncWmiGbLDlaZE7EyY167JMlCWe/iwFFcdasJqYbSLS3Y8V6WZnmEo2HxKCWnvs0JrA=="
+    "sha256": "16f07a93b9f325ce2f7a5947905dc5eba5bb4401df53a16454ebb20c04993e53",
+    "signature": "gakH/tX5cI7JMcwvocoS/kSJ649HOQcau24TstNhSmYAimVsIODgzHqUb0/KGiQLKDAG6vpCCDdr0y4OZEphiWRyuU1dNPTg2Rh/irw+6MC8j9XkbQUN2graNRe+/LuhdtyR3FlqrK4JOi3TORjak3z+ZEJA4wQcL9ddDtLeNQMPPRD2OQPEGMoTgDNZi/PPZSyxaHuisFfM/Wh458w6vLlVNVeki+X4N0nFJVc3etdzezV+2PtfYS01ol9oh8+RL+FFs7D3xSN9UYKJOwjb60fYbwUTBP+ioB0EQYkRnh4WZ+2T5Npz9OcXcUBVoZ8+b1kIpkXs2EYj3DFHTH5kYQ=="
   },
   "appli": {
-    "sha256": "625542be19d1eb643bf0b7ab56a6be3c15dae79a31818558baa44d592a9bd60b",
-    "signature": "jGEU254NqQnQEiWgk+4Z7Sy193vozNJ0ULVe8Ukc7rUPRH5f+QxFGZEaWQ0eRS9XObX5p4/ggQOgUN6zq2UnlIPMi+2Fh6rmTjzQILunm0Ei0V+g3GayGCtH/H7E9402CYdkmv0vEEf5os+x92EfaqCYndGgw83B0j6TjSJ4z1EwBEfyocTCqjsUbM+oLAndJE5p3xc0O4QCgGovwc1+85nkprgBnGgD4vNcnuwfk6zeicloZV7JWXyP4TiHjOBd9k2rgfj8U1S5lP3XejzW5fyadRKRn+pORmq6EXBHxXOrK1+xCQh3KMOLVIu49o772bFF+B0NBpneGRUZM9QDEg=="
+    "sha256": "135923f8b3908e244eede38d43bcc4af82c344aaff003bbc4b968c9ea08ad447",
+    "signature": "lz9c0w1ttkoKwU5FKGBYBrx8ECFenVigPf183wAAxoZTR3q9UPw6x/m7Jf7/cCl15jPVNqBxMUII8Xy56CayN7maCyniGd+DGeUWFhCBjfRBz+I3qXiAfN+7YiNRMCNYyh271ARR30rsOJgKje7XavMrxz+meX62PhEoKrKKNdPNBY45yZhmOw8Juev5hJ5Yza+N416hXo4yoEAuunRgAGxS1k6+cuCLWG8q4mRSMyobXA8Y+JSrXuv34NvD48NX8XRgcMkID+0C9iTKnOYBRX7knd7BVPuA+KlGEkzfNQFJGOpLnreO8HyC6b/Db8hf4xOJPLhWwYV56qPdjldcBQ=="
   }
 }
