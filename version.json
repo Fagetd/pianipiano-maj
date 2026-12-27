@@ -1,20 +1,19 @@
 {
-  "version": "1.12.0",
-  "code": 1012010,
+  "version": "1.13.0",
+  "code": 1013010,
   "socle": 8,
   "notes": [
-    "Plomberie et électricité : 10 nouvelles fiches et leçons, et des consignes plus sûres.",
-    "Premiers secours : tout comparé aux recommandations officielles de juillet 2026, 5 leçons et un guide en plus.",
-    "Culture générale : 25 leçons de plus, du logement à la fin de vie.",
-    "Connectivité et esprit critique : opérateur, répéteur, clés d’accès, photos truquées, publicités cachées.",
-    "Recherche : en cas d’urgence, le guide à suivre sort en premier."
+    "Tes 5 minutes du jour : trois petites choses choisies pour toi, à cocher dès l’accueil.",
+    "Bricolage : un souci chez toi ? Touche les images, et trouve d’où ça vient.",
+    "Bricolage : toi, ou un pro ? Trois questions, une idée du prix, et quoi dire au téléphone.",
+    "Bricolage : ta maison dessinée se répare en même temps que la vraie."
   ],
   "page": {
-    "sha256": "b0cf5993e68d84516dca3e10f2fdf03a1e20e072760bc15ed3c46e8263f2f21c",
-    "signature": "KmdWlHC7gqotoiYBk1ANj8KsgjhCWHnDhCw2o1fYQ6Xd3ES2/qjXOJxeTJqewy6jiWocRbwMI1gTdqMVIDg+kY83hnrghb1QZztj9F1UP4NdXPWTyw0M41k/l2B5w0X5WFDvCN060gADcZd/klf9zaoG0+3Mou5VKWsVaI7DW6lN+H5TDCqt4q8/ffd6b2z2lSeShHcGwvy/beuZoXdzYZi5B2H3ehIfyVHQmJdYGch41rGEw5NU1Af1Bgj3XFitIp9rZAT7/8nBX7U5j3dn9EYgQusKBE51hXMZp2ux1N6F0WT35eugCBpYbr/CR7qEzPHUIidEcsMk170DXPxgTA=="
+    "sha256": "ad01ab30dc26f7ebf28c846667d5193c41a56e467b52224f294a94c9c11f5f67",
+    "signature": "FMxuzSBays+5Nn2UFqkZ4IQwP978nUnfu97hbJ0mqtF74w9jjpk4e+H3xTFkMAT70DNZSWQqOIzAeHZ977JDgqrbH/fn3eLSqo76hMZs3veDc2Aq77oRprYWPxeEOuWRIrGNn99uGlS/kCPFIUzSWDBAFP7MFx/Q1wlyZi3JucADL+am/lCT1YheHuLJcg/7O1CgLmdoZj6TeipfP7I8jjFFwsueDOUBh20nn4nrrmpnM+Y8nuRfbqDfIFMop0tYTsQaJg1ua+lnPdairbiBm+AlphNWor33NgUCkqhRdgnoOnT+HuOeOjheviTy19TlyxpfXIkN5YUcuH6gIspSmA=="
   },
   "appli": {
-    "sha256": "57bb6809881c96ba1e0e95cbf82e8a7b19d23b9a8fbfd4a91ab7f99e1a6a0337",
-    "signature": "zc8QCIPwNYPgOuz/yMaRnNHnFzCU0DkOCYjtfC3m4m3NSboLLLR6ljjwgxjt3OgWMvbS/YX/JT2n9zM6m+6GAiTs38+vc06YkwC2sCKXGyvNDexL1BkseHNoK0YmUuebS6nQXgjFs5P0dZYq3MtAIsq2AQULjVuyHcjZ2uEKiLOOlKM1J2+39rnW+skvb/FzW7xr7ckSVBXZwNIMHjmbj4vxatXoNwLQszIgi3vZuVJKgER2zMaJs0DZNqxEmcc+jPgNNLqhRJxq2V1HyH6hKbr6HDt9/Kv01mmHItcl6UrzfcbsfouxN1VaDzFDjQhZJLY3By9Bvl2rwc+vm8WOWw=="
+    "sha256": "fbb820b0dfb4a2d078430d14b356584240011eae8431c4ec5988761ef917f6d6",
+    "signature": "n/Hckq+BilnscWGR/gyuFHQR6QgXuVamBv+eZSW6hZEGQjLiapYB2wKdsdEvkPv+PpNZbcPGS9bb7wnTk5khYhN+IzHrbkQbf0tMvL70ud7PSrtg40mgqwZHh23Tdf2OhsbjNBIXKXkQe9cAF+aTgui4oST9IjCozWpxuIGFWFhZ9fOILusarkiA3hMeacwEjQ3la4Fcq639XIeWNXIakbwQo3KF42upENdWyXIajH+dsZjc1YXJM1ifgorQvC/5crB0pUOkzBfKGUysi8lkjh2Jqr1huynfD+3CZE9ZebhyMQaCyYrZ+zXAy31N7JiDcrq7kLPoZbheSSLEq6ENkA=="
   }
 }
