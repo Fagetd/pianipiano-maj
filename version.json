@@ -1,18 +1,17 @@
 {
-  "version": "0.6.0",
-  "code": 6010,
+  "version": "0.7.0",
+  "code": 7010,
   "socle": 6,
   "notes": [
-    "Quatre instruments et un fond de pluie ou de café",
-    "Mode nuit et séance calme de cinq minutes",
-    "Choisis tes jours de piano : un jour de repos ne casse plus ta série"
+    "Les bons doigts : une main animée te montre les gestes difficiles avant de jouer",
+    "Ta courbe de progrès : ce que tu ne savais pas faire et que tu réussis maintenant"
   ],
   "page": {
-    "sha256": "32f0763a5aabba302c442e31d4d9b3af9ba6ff6732b869073c96ce700071d609",
-    "signature": "F4u43BtB5xYr9pnUx3kAMxpKhbaXTVvH21mkU1JU07r01lQ4VIQiDS/kl8Otu1QSBmua8FPZ3YPOyrQSzHkKz3m8/ir6d3Wfk47v6+QPG60Q7BVhzL1SD8yKpbG6CNpG2Bk8SSIHTFONe/8XR+otXoGs5+9ngQvE2bljOglE7/ivBpFoTDxCQa2smRcfpyID52eWP9lI6r487Xndd+/ZfROmqYSRF240RwxWEPOatBJ6yJGxBSDWVnTDO7GKEh7FeMTd6a2eDwb+DsuYOA/4/qC2QdOk8HTVJT+WVb+7mfYuvAkMjh3fXCDRMBTT9CqdHIvT1hO9TRjMwQnSEhGlKQ=="
+    "sha256": "6dd321eb98de14b2179e9ecc0c52089ae7408d44f8e0521143731bb68efa3486",
+    "signature": "oRKinKN5mBFoHjT3D/l3Pej91+oPqqGlD5VhMJ+VpzQevQi7DXoCthicnMgkhpiMJCTJ/WFwBlSMXwnUW0zXkuCAAeTypd1HpGd+NI1TuzLqoiYwXrEKIRrmrc/0w2VpL8/ZAmvLm5PLvQCS+w5TBCqVNq/Bp1cy9gMV6V8EkTjmO8s9RzA24ipQcJndDAIahEq3I8iSloM8Cr63bNIprMAKzcEx9jy5AOnoX30Xw1+3A6UVtmeDcghJBc1Zv+BZyXzyE77cK7rq80NPMTOrGsNlKsxtcDpZsrNhMtwzK74PGvBa3WofT7ONIoYTR6mTPMaRQ/D/i1nf1un8DhvGFg=="
   },
   "appli": {
-    "sha256": "ff51f93a326cf15d088f20c89c813220de267e1ecf53bf8f51cd6e6f2781ba55",
-    "signature": "p3BbtzsxH8vMaaVhQyZcRQffkvXEOueqPllM5WubTf39bACI8kalunsIVgoXXMZfvjkKEcjwQ58aXlNc87DO4OP5LCNk2Fqk0zp8K+rMaxmUBNrmAgZ81MT6/SKjtAXsqub2F1Sxy1Hv8vmLvb1+HdowUYH84Q6rKUR9WRBjP7qeerMksqZQB+N/Dlv8iATDs7bDUC+8pbFRg29FFF/0K84IOM6n1xrAXDPpSEDMi+/exd7ntRp2+twlFEaYkQsk3BOgpO+efujDUneA1ydfw0d78aWddfLnz9ysVX6hCCZnC0iRpKUlOQsd0qM7bIhrzMH0Qvs1KzfJ+8lEGCdFxw=="
+    "sha256": "0bc321b608550f2e4ab07de7053c87b5a2e79f1230f6633d45e491bbdda1ed6e",
+    "signature": "MevsRNAyQpVqVPeMa2bg3ZpgQ9wu5mJZ69e5Nz6BMW/+2+IvHmp6zasHOCBU6G7X3KMFQBM/OE1Z2cfIbQFloVxXSVyrp6StrcYxH+7DIHmYYOhZRRqFYTnD9VgHlw/Qj0aktWe4bM5Z0rLi1m8I5eX3vwBBr+qXRp/sSS6/0ADa30h+jOxsPQR5G+1isyCfvD19NNcLXY04gDeI52JxvqJElFLtYrVfQfXcw9HVivHXMQs2eBY/2Z8AhcmK/LM614a01DPMVzy7i4Qnbz7KUXtg/CjZhJz8B2zUidjmDbkt7OqffH2GwApTk+O4tpeIia6H9JNnztOPZESV+l3raQ=="
   }
 }
