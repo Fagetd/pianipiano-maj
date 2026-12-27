@@ -1,17 +1,17 @@
 {
-  "version": "1.8.0",
-  "code": 1008010,
+  "version": "1.8.1",
+  "code": 1008011,
   "socle": 8,
   "notes": [
-    "Bricolage : des parcours Plomberie et Électricité, du plus simple au plus délicat.",
-    "Avant un travail délicat, les leçons utiles sont proposées."
+    "Électricité : vérifications plus strictes avant de toucher un fil.",
+    "Chaque parcours de bricolage montre les outils à réunir."
   ],
   "page": {
-    "sha256": "7f3ea99cf12468a09a0f4f48ad949b0ea06360f2d6e2e8e63bb35936911cfc3c",
-    "signature": "Zm1OU9I4LPPdTf45vNVqs//eamFAwY9IwX4y/ZafDnBT/Os4gYPsgZiiuIoXCNM964dc2OD7p3rY+OA2hv9i5C62cki0RRn482wRWF5+9OStrp8qYV7oUvTNcBwHeq4OSvLS6m2BGpPvmOvf1rIRUZkVnj9GF8L0GTn1DnwiRPdV0p1xz2yHHmNwBo5R9W6i5pvI8IEm0nBBn9XOGo/Jt9I48OMlplOeJxzYteXnfW0QOGH/QoOzZ15rgarSPMNtOgvn6kdXLi2YwbMIree18X0XQnRJ5E1VTwNE6T3Fnl1J89tcBftVCnYb7iULpV95g7oBIGFb6dnc58IXftwzJg=="
+    "sha256": "bc449a6bfc8eeaa65352ed122ee5c5a41b2589c4cc761abc1f51f0de25f207d1",
+    "signature": "BC4259I4L3wa52ZwpTv4DVGRLHlXR3yKxQ9p60/xXm92AmGy/7ZrqpL0jLhlGmy6oUx5hpZvUacuRUxegNhfJxcP0UfEr+FqPwApVdYSPrTCOMjGp5v/6kra8EEWXCmDXwfDM4xPbsVQ9Rn1oUF/DX7aDZ2anYihhQDMJbiF+eZbAgSDFWjnhmML4ncKD6/RNv7mKeNSRj/kr2tG9rAbXbdbZaeqmsktdSOyIoeGfWKUkFy5uDiH1ed3sXIFwXByR6x6iXhxYkwQJyHWfHy4CWNJI7qN4nVo/iNSxmpYH3SPrOC+mYbf4sYz//zOF8WKAwjuFPlZJ9gDTiG59/7rOA=="
   },
   "appli": {
-    "sha256": "e1680aab927632ef3945851153e7ce987d2efed057bd80e6db08905d0b3a13b1",
-    "signature": "unpUfPUDwYf1unCz3WeFLn3F6/NQD6nZJp21JhLZ0bQ66ExQPME+kCT/IBQHk1tzqTtTZc3mJZ9bNiFIaQUTuiGxpyT/BVbnUuFX1GM9lkuocvnbdunGOsXq7nGfoPl4o/8VjCCwFZSbhCOBS4H0EdB0wiz1bXVji6mfOuYy2kxi15F0TuhlmU8xpBTf+IlT/L8G1YiBaI4La+0swSrh1zZPGn2mfVbHH64st7X0AqyA+FCbOJZEXTuev4rIwa85OXY8tREOLRVvSrcsgPxFznzMj9A/G8xrKZmor+Vim9yxaEqnz1CBySQuMM+ZhkTYK3bIsSADyDHrHDfl+GYvEw=="
+    "sha256": "d09816749e391f4d7d4365d3a9fe893e016ada173bd47cba5e5553530e15c16b",
+    "signature": "rS1aZ+OmGSva+NSUSe4Zf8FdoSK9ZuL9da9cCpxwSYbrd9FcTSiR4SCnN5Fpb2heGv0kqNxqnwWdD+1bKcIRhGpQZPWql6tGRhxUBJ47QhEZX2aTiJGWCU3aNydQu6GVUu4Hf+ovFuo7w+Uv9Sp8XTNCGTTRr8TaoksuLgYpK5EFZD0zActG8QORbjT4reWoWAIxCJuM8UnHHYzohegymx5qXHDNT3bSaE3Aqx5mCi9+Cxn1hI6A0a27wdtzz0OJqMRAB20oYL9uBUjVGO7zPf1EFcqArm4ZoGhOab1H19BJbuwCHPBIHkgho1pyU/YxAcFONYCWFeSJugH4/TQLUg=="
   }
 }
