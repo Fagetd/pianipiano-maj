@@ -1,18 +1,17 @@
 {
-  "version": "1.0.0",
-  "code": 1000010,
+  "version": "1.1.0",
+  "code": 1001010,
   "socle": 8,
   "notes": [
-    "Toutes tes applis au même endroit : le piano, le bricolage, et les prochaines",
-    "Dis combien de temps tu as, et choisis parmi des idées",
-    "Une recherche dans toutes les applis, et une seule sauvegarde"
+    "Bricolage : 6 nouveaux travaux (ampoule, radiateur froid, toilettes bouchées, courant d’air, poignée, ventilation)",
+    "Accueil : de meilleures idées selon le temps que tu as, et une recherche plus lisible en paysage"
   ],
   "page": {
-    "sha256": "16f07a93b9f325ce2f7a5947905dc5eba5bb4401df53a16454ebb20c04993e53",
-    "signature": "gakH/tX5cI7JMcwvocoS/kSJ649HOQcau24TstNhSmYAimVsIODgzHqUb0/KGiQLKDAG6vpCCDdr0y4OZEphiWRyuU1dNPTg2Rh/irw+6MC8j9XkbQUN2graNRe+/LuhdtyR3FlqrK4JOi3TORjak3z+ZEJA4wQcL9ddDtLeNQMPPRD2OQPEGMoTgDNZi/PPZSyxaHuisFfM/Wh458w6vLlVNVeki+X4N0nFJVc3etdzezV+2PtfYS01ol9oh8+RL+FFs7D3xSN9UYKJOwjb60fYbwUTBP+ioB0EQYkRnh4WZ+2T5Npz9OcXcUBVoZ8+b1kIpkXs2EYj3DFHTH5kYQ=="
+    "sha256": "cdce340b4940b9c7708adbcbe05b2397b486b332dd7d0c1c96c54016325cd3ac",
+    "signature": "lxAdiE7L2f4DOmOJxFFO7BGWO0OO8x4x+OYGkznZ4tSh9DpG9pppvKJxzbdva7Nx45RY5lzcVBe1cEqZ0D2e+308QF+ebxvj4ukeojTP3GIwWeaS7TKebNT0SdxDSVhSAoIQ1gC+29M5BsZwKpaCkX8cKufsqBm7Lan6TH8FnuDEULCdnWMFLtqLwUUT5KUk/wGJdaVBwdfH87vQG1VVoS0/L+0kfe4g/ndzYhFQlmkf/MSJgZN0WDN36115bhWX+Kq+TU6UA6u+z+1hSFTgRXLOzcjn1bRv7vyRpWBPQkCOyt5Gx10jC5m6zJxICWeSDNcEU+vptcbLj0T8E5po+A=="
   },
   "appli": {
-    "sha256": "135923f8b3908e244eede38d43bcc4af82c344aaff003bbc4b968c9ea08ad447",
-    "signature": "lz9c0w1ttkoKwU5FKGBYBrx8ECFenVigPf183wAAxoZTR3q9UPw6x/m7Jf7/cCl15jPVNqBxMUII8Xy56CayN7maCyniGd+DGeUWFhCBjfRBz+I3qXiAfN+7YiNRMCNYyh271ARR30rsOJgKje7XavMrxz+meX62PhEoKrKKNdPNBY45yZhmOw8Juev5hJ5Yza+N416hXo4yoEAuunRgAGxS1k6+cuCLWG8q4mRSMyobXA8Y+JSrXuv34NvD48NX8XRgcMkID+0C9iTKnOYBRX7knd7BVPuA+KlGEkzfNQFJGOpLnreO8HyC6b/Db8hf4xOJPLhWwYV56qPdjldcBQ=="
+    "sha256": "7ac219346a747f6525ed517d58e7fb32f902561556fae320f6b472c05ddd80b7",
+    "signature": "fba/x6scYPPtlfEckEuT1z3bgqQb/Na6KkBig1E6ZDRVby+eOEO21aam11di0ASV0GJZw+zgBhadJgn982/lHc8csryOBxGrLMK43SRybjOyt4gm20T/NsEkh2ynyaE11CMZ20JByb5G4mDFNi4fwkS/G1nbPZKQUflLpZHsbqTwnOCMaS1sW7beCa9yBXG83v2bNWJyQTj6zzj4uOc0GzasgmMnOrYtgG/QV5JWcC4WI51tYu4AY9mi3cSTwfo0YVG1YVC7yJayokSNTIM3lOVNl0obSf1PBdt91WiVsmkciqMtSnHsJuNKeXbOfCoUApfZ9bnPBUP/cAeKKYK3PA=="
   }
 }
