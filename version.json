@@ -1,17 +1,16 @@
 {
-  "version": "1.10.1",
-  "code": 1010011,
+  "version": "1.11.0",
+  "code": 1011010,
   "socle": 8,
   "notes": [
-    "Bricolage : couper l’eau avec un vieux volant rond.",
-    "Couper le courant des prises sans se fier à une lampe éteinte."
+    "La recherche comprend les mots de tous les jours : « prise chaude », « plus d’eau chaude », « wifi lent »."
   ],
   "page": {
-    "sha256": "b23c5e2e3b3537d48cfa0b7c6e0ea6c59179f00e5dd7f4dffbdccff715ca9695",
-    "signature": "iPv5CKm3XV0Wh0WVeJbNE4EnuxmcZEk66cIPp1A/3JH+k6njK0uDEnHg47y8SkanNtjC+OyHbtkLprTXkB3KI+fE2Fvbvdi1Tjq9+s8S0AJwE7ajQjEt+/0LgN7VVroOlG0M0Tqvq+WyD0TiqanYvzGZrAFatwpTUJbrbS0xXssFqz2mdo6FBKcWTFG235YyJ2lMQ88ZWHXZsMYoxVW7Doqkfp+uyEnhfqJ4DlLCAimwhPzQDZMIPrrmCjrLTW/0CZnpwPKSUtQWrWF6FEJfPUqV+1333p1alHxRhiNnwNsQWLq4okTSl6Od6odqrEtJubniEWyGSTyr+Zm4sLfIOg=="
+    "sha256": "fe03384f2d2d0b4dfcc7016f5be8eea6780c9b1e46b9eaad1ea1e7b220555b86",
+    "signature": "FfLsJEK2V8hrRiA6O8zAQfdAdohLdkPkvlImJqyBtmFSrmwkfQcFDr8uIXEWxm/P078D1B+PqiKMmVlqbatEPYZLre1l57e3XoKSgGelBg8bomZaaN2ijbnN8IREDBX2yw3xtpzx92EXFKPGuL4R65HOanOuIiJ3Y4L3lkWev32dk62Yi/hK8XLCFH2WKI+FATiCVMCWs8b57MPVM8pWDrnAC4RgqGg64zbN/veRyfTG8HiYPiK1DRqnI5DEM0J0vHatoFjvGLVppuISIyo1SI1t7ox79QeI7/kSBxfrEOYVTfcAI4ak4hpcTWfRb0QlY6JD6/lU4GKeaa9d7/NxoA=="
   },
   "appli": {
-    "sha256": "53f7a2a13fdc503ec130b9cedae3a23cb56988aa2627f807e0ac7cf4a4175ffc",
-    "signature": "Mmi7TCX7HDKrOxNCug30FSZjgz2Akz2PPLWyegMEVmYoE59VifMxML3GNi0+xFP3q1m2h+40/bzUQi8EaZ3r9f0aOqLWn5UnQ0JLTuH7hGjKJ/q33Ky8KydMTM1uNsoZndiGd1rQKMth/KKbwf4bvAQGWTRvZxtTXzlzgxVqqvllV5Ndhrq5bNrEeFlWTLlH7AnNkjir7mKiYA7osqMwX61AR5/iRzRo57zoL2lS1PNlDCkMHG5MyRIVj2xJOjJsS3n0kWxMuDz/UgN4tjg1TKaZIT0lEmstGOaUL57/CsvmcMJCGQLtoXuXMloT5G+xq4Tuj/jPzh8eaq9YZan31A=="
+    "sha256": "d0a5b36c993c200c93deef994a03d90a040d4c05fec98abe4614630d5001d6f2",
+    "signature": "sHmD5f0MjoBGQa7NWCkluel9kQQdtIort48RmVzOT4vW1XzC15JVmVAHbbTL9AyFDKqwd5UrqlixUMgLLdupd7fnUD++/uGt0lCcOI2PYGuw1zALrHu2q9o/kHHMZLmXzVcEMgG5ooi8eB8eoENijDvT0ev6dbE6zMOkvuH2U1KJerRQWL7lRT19oloOiYkPQ4TMOvuH2haYa7xUc9pASK4H/RQ1PNSYSYhk2B0UI4cH+MkU72Pf15WON2VGtqng1Bpflqr3gmQVAKWSeOm4OayUWkLRjHQf38ZYlbqE1Qm14Eef/eBhvDW4dS580EFkZFTMrzw/a1hDfrAgOjpZxA=="
   }
 }
