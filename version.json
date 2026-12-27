@@ -1,21 +1,17 @@
 {
-  "version": "0.4.0",
-  "code": 4010,
+  "version": "0.5.0",
+  "code": 5010,
   "socle": 5,
   "notes": [
-    "Trois niveaux par morceau : facile, normal et complet.",
-    "30 nouveaux morceaux, et chaque chapitre finit par un concert qui ouvre le suivant.",
-    "Jouer à l’oreille avec Presto, et un échauffement de deux minutes choisi selon tes erreurs.",
-    "Bilan de la semaine, classement entre joueurs et morceau défi.",
-    "Import MIDI amélioré : mains séparées, changements de tempo suivis, version simplifiée.",
-    "Sur le Mac, une vraie page de partition. Sur Android, un widget à ajouter depuis les réglages."
+    "Le voyage de Presto : 12 villes à découvrir, chaque point gagné est un pas",
+    "12 nouveaux morceaux, un par ville"
   ],
   "page": {
-    "sha256": "136671f830a502af1c7724a004e117fa39ad4384f6bbf413d690c468b99757c7",
-    "signature": "Dh2CVb3d7DEZaVE6riDj9Cb8l/NA22ofPDpUdUqIMhPM3PPm1FcBVzyYp/MAIiEf/5Jywl8+yNfGxkjMfnFD5uF2XRiD6RCPw8eji9Sutr9TJss177tLNCZ3vF9xN3UZGxt1k7fFWqj6YVBliJ+LbxISDdIT+mU8BMy0q1hTft61oLUPlS3HqejPcCIPzi2uSO0Z65OOGAuKNEpVup8wF57DRZOPIyIiO3cdaYWH7vZpyUKQj0uxuy2TOlKcZidDveCZGNVve97LnEiHUTB1U6tSad2r8o5Oa/j8fzpb48ZUKDEYe+HLnKOZsbE/BQskWNdGpZYOUbR8icLX9CW6eg=="
+    "sha256": "234ba811d59130cc9addef1df7bbc00f576423845b4a68b9c967aa2ecd731e31",
+    "signature": "kmZl1essVmFviXrY6VXH9df0L4NOVnFKSV5lVWxYftPgjtfBYfmoqINNgMFA9GU9XNnyE7uTmtyLrJdIP5J3zm3hGkAEaU4KhTsFZ0rWJWSiX4l0FfvEdu0wYWhTHbs1Xb1Cm1NBm9LYmjTHQNeppqftGE/C6jhx8HOYyWbAMey4M5nZfLRgF3yG6frkCfIOHle77u+kpdENZ+gTukJ8ZKUfihJI9pNiqIUexwcIUiKiquoShjBtvyqD4McVqLYY3hah2/jrowrlLTXcY0fiA7tbBrDjDNwQnt3ibyB2kubG/9OJX1WPDjpec4qzCEW6l6YsyigFVX/k5KCYsc54Ww=="
   },
   "appli": {
-    "sha256": "7569aa9d164f80bbc56dbde15da88cc3d9c26a57dd41c8f41018c41bb8a955e3",
-    "signature": "uswRFghWuBBOrk9IShgnY4mI/cDgus2PtNiESsYxZBfnrQy5D/CG996Pbra5aCrCcIT3wgD9Svk9gnmlGP4fuDqEra+ncyigEeIZrD2fziWP7cGPQUYmcNRAfeiOcJCFDFw1L3G+JmskkK89pUaWM23XEJZ80yEsrGiKLockUm3Ursfr9WQZ5TY4/atrKw0f7e1gNwmwNF0UNgidCAr/dRYvkhAZ8Poh1HZlwmnEZYzXn6lheTD9ceWdCeUFXcDgoKmOhV0EawW+tnwytDS4B0am91TyKbu9gS+akod5LHe9fNL2qOBxbBOjWoAQqla1Oasep/Vs9WHSjYseOEfr9Q=="
+    "sha256": "7d02eaabf450a9c20e47166233b25cd052d5a81c75c1bbd5ee53e73b90e5e09e",
+    "signature": "V4uTYNBseE25TQRbj1lDQjvc225mNb8eCunYlwjZvSmZNRSQogMskbCDWogmFj6qRhmbCS8uujIZbMBc/xS3Nh5/WBtHQqysA7msnnrxrf29B0NHN59QtmlOowrpKwggABwc508gpJPxf5xRKGOD16OPqrDYFiC9LBFEB2UsusZbs87naxMlvWJ1o0fy3nbh7GEAOgjgvdlk8nRfdHrfQpAaH50n/wg8D8BIhFxXrB0YZS2/72y0Ps6UCHL3pIqzfFVlvT1JaybCR+bZtdl8iyXZqz4IkBc42XXIrbp0O1ZU1Cch51n6z6svNCfzGUS+0jtXrVnL/HyU5AhJ7OZN0Q=="
   }
 }
