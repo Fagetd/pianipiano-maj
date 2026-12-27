@@ -1,17 +1,17 @@
 {
-  "version": "1.8.1",
-  "code": 1008011,
+  "version": "1.9.0",
+  "code": 1009010,
   "socle": 8,
   "notes": [
-    "Électricité : vérifications plus strictes avant de toucher un fil.",
-    "Chaque parcours de bricolage montre les outils à réunir."
+    "Plomberie : robinet qui coule mal, fuite cachée, abattant des toilettes.",
+    "Premiers secours : une question du jour sur le coup de chaud."
   ],
   "page": {
-    "sha256": "bc449a6bfc8eeaa65352ed122ee5c5a41b2589c4cc761abc1f51f0de25f207d1",
-    "signature": "BC4259I4L3wa52ZwpTv4DVGRLHlXR3yKxQ9p60/xXm92AmGy/7ZrqpL0jLhlGmy6oUx5hpZvUacuRUxegNhfJxcP0UfEr+FqPwApVdYSPrTCOMjGp5v/6kra8EEWXCmDXwfDM4xPbsVQ9Rn1oUF/DX7aDZ2anYihhQDMJbiF+eZbAgSDFWjnhmML4ncKD6/RNv7mKeNSRj/kr2tG9rAbXbdbZaeqmsktdSOyIoeGfWKUkFy5uDiH1ed3sXIFwXByR6x6iXhxYkwQJyHWfHy4CWNJI7qN4nVo/iNSxmpYH3SPrOC+mYbf4sYz//zOF8WKAwjuFPlZJ9gDTiG59/7rOA=="
+    "sha256": "385614629911dd927425f114e17d55aafdc76ade50ab8660f9c6eb44cd5d1c66",
+    "signature": "BSacqFAYZjBJzZ8TA3KwL5U+HqVAUZ4jpquILV8TgwkGPCkZy9SqQtOkx8i18Qiqp0ZFu0T5tQP34Vfh1fKDsP5tuiKTcben1Dz/4Hl0lnATHttuI0+xxOSKuQvvdkOtpQCzlrshHmxvDUK1MQq4is3fRJ4yCJW5jJyMRD1VI/a1Tg6AiBsUrMa1WTAn0/8EtfQzmt/Uvi3owrwRkDZmnk9Y1cVZqS60lCQxBNukhfSDfeDrXOhKhwHsQ5eAmPRHV6SeWE9D1wL2iE4rWj2ShO9U/h0XVGgVRTMLOxBwihEbaVIoVOEFKZZ8w5c4ku55Kri44h4S1l8xFWzbfws9bg=="
   },
   "appli": {
-    "sha256": "d09816749e391f4d7d4365d3a9fe893e016ada173bd47cba5e5553530e15c16b",
-    "signature": "rS1aZ+OmGSva+NSUSe4Zf8FdoSK9ZuL9da9cCpxwSYbrd9FcTSiR4SCnN5Fpb2heGv0kqNxqnwWdD+1bKcIRhGpQZPWql6tGRhxUBJ47QhEZX2aTiJGWCU3aNydQu6GVUu4Hf+ovFuo7w+Uv9Sp8XTNCGTTRr8TaoksuLgYpK5EFZD0zActG8QORbjT4reWoWAIxCJuM8UnHHYzohegymx5qXHDNT3bSaE3Aqx5mCi9+Cxn1hI6A0a27wdtzz0OJqMRAB20oYL9uBUjVGO7zPf1EFcqArm4ZoGhOab1H19BJbuwCHPBIHkgho1pyU/YxAcFONYCWFeSJugH4/TQLUg=="
+    "sha256": "88e529b9facb73e469bada8355a6cb39ce3ec83cd9ce2b1c69d65d860adadf29",
+    "signature": "DLf1q6NzrG59s7Lv8aJANP1MZjyVZNznAF3Yfv25pesMdVT60XA+E6fGmyu4ut+gKk79bbrzr6lFYSD8eiWpH4QuP9GQMUhH51EqECdrhoKOKXgpSLqG2LI9BXhW3bNF01a0ewH86hFIttZxEqyv5zTN4Oq+QW8n23CG3TFPzxGYCFezgz27ZnUXFd47+95/57SK/okPjNGaPv0FUx0hLf7S78l8rAa7tGShDg4ssRHtEf/dcL0kAq91uZLjdIonf+0/Ii4NlOlsGLZKH3vWgcSUPwMIKGLnNN3+FT+atNsEINfgffltelqeem1yehb21eSlz+vitntJNYstnlH2vw=="
   }
 }
