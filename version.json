@@ -1,19 +1,21 @@
 {
-  "version": "0.1.0",
-  "code": 1010,
-  "socle": 2,
+  "version": "0.2.0",
+  "code": 2010,
+  "socle": 3,
   "notes": [
-    "Les notes descendent vers le clavier sur ordinateur, avec la partition au-dessus.",
-    "Leçons, morceaux et réglages redessinés, avec Presto plus présente.",
-    "Rythme plus précis, et une leçon quittée reprend où tu l'avais laissée.",
-    "Le bouton de mise à jour est en haut des réglages."
+    "Ta séance du jour : révision, nouveauté et morceau, prêts en arrivant.",
+    "Chaque morceau s'apprend pas à pas, et tes passages ratés reviennent au bon moment.",
+    "Les aides s'effacent quand tu progresses, et une basse et une batterie peuvent t'accompagner.",
+    "10 morceaux et 7 leçons de plus : accords, pop, blues, improvisation.",
+    "Presto a une garde-robe, à débloquer avec tes points.",
+    "Un rappel quotidien, et une progression partagée entre le téléphone et le Mac."
   ],
   "page": {
-    "sha256": "25dc92e38a873e155ba0bbdd207c50860e55cc105d67e376d30bbea73c2b6630",
-    "signature": "qe6QBoV+49rg/ffjDQKuJxxZhD/uFyW8EZe5ChWoYpzeLVuGlC0+P9H5jCQiH1pIVG28ejR4nDB8TaMEb+C5W2DmQ395H8HsLavbv6AlsI6F0gkFrs8yYKSh0nnMHadved/Z7jO2tLcfLlo7aWR0ajEamsCdtGLSTCHJkIRJyDpT8E5kifmcilv28oNeFnwzh3Ghgof0lUXMnrVSsH2sLDFPVoaZq7XLDk2ecDlUjo2SfwwRPw2aaEaTODWf45loVZvMcvq+bfzaY+bqm0keq0j9HJu2DwbsJaQgrc6y4I+eEDj3y53ii+lnqvW1dahkcuiwLsmNMuKFwiB2T3VdRg=="
+    "sha256": "c071039110039c3bfbf0b243ac10fdb5896be8433654af31c825f385c34de8f1",
+    "signature": "123a5UXOXMnTtrfcdrMwbcA/ckVwVp8DPnGW7AiwUuhYuLCe6EosCE5c7uq1rQoNvmFiSMA1eN5ZpZXK7uJJDm4ednIAeVQMtmmcMRU4QjWrc7W7xmvvma6TcI8DlYLqs6xiOc6pUnTFOCZnSfcIJem+dJUlIKXRuo+h2hWwNKKUEL81vgNG2ZP5oJKKWqMKCFYmZcX+MI+bgi6V9X5fsqqRCLesCH6+urb5HLBjQTu4CemOVTBDFvIGO70/+KONtRsF0NcYItbZ0qzBege94tUxjt9Zh/+O2PJy1h6y5XbphPVVZ5zxlLw88WtKtzK1qCsIVLKpvzlC6fhbVExkfw=="
   },
   "appli": {
-    "sha256": "edf280adc5782bbdde12858bcec2801ce80db4ba03472e8ca676a2b191bd2d76",
-    "signature": "20xpps/AOEfJEdERkacUHxjWFIS/cz4NMik2r9TyuZYpW6o+7nSC9gAM4hK70hAbcncif24GXvRAyi+72pmvS6hjY8H+A8POgyKymHT0BL8oKvWqfc2sZ4UD6jnsg5CSw/7cSEpDMfOp4VNiib6+gNfQ1zwNY2uTXkmvl1kM5NJxgufGMecXF99zcZb4FTouYodQvAMDApBH/yR11HUsr/ofxYDZuaYRFz7HHoHKt2EpCslj8cVUnTxoH9jyg8hOrPSm0yLqt6WBRNDHcXEkm53RR/FleWFrVke5MPkEuh6IplME/JacbI7CMUl/ngGxzSGN6ym4UuhZyfQqU893JQ=="
+    "sha256": "b00f631d6736583bd027d36579deb59d3ce92f43f120f03845d488cd1fefce97",
+    "signature": "0Xx0y9ApIN0knBO277SkYzwMTaC5gnDmglNRTycBsIg1u1sk/1z40/L8dtER5mz3M1PcVGV5VNOWWy0jI++tw8eh/DYOjS5+3iE26K8OlVs6sT+wZO1nzA43H8JuiMUAEkjsXVlmMqN/yqjkpIxSX1Ma7qeA2pdXzqjLeimfhgzqk+QIRcX2gtwdHeJdcYwn1qtxCV+6S8v0g1JZuYaYnFLecd9XYusxeV7VG5JhyZV1RJbFIGtVhzc9erSmEhNDsDZ0jrHkdvljggUkju6lcizRMZqj5UxzOJ4G26nwn4SxhU7zyH9cg0iGgZpkynX+HfrE9+bwc7wg7sgA2Dh4zA=="
   }
 }
