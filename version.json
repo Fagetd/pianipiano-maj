@@ -1,21 +1,19 @@
 {
-  "version": "0.2.0",
-  "code": 2010,
-  "socle": 3,
+  "version": "0.3.0",
+  "code": 3010,
+  "socle": 4,
   "notes": [
-    "Ta séance du jour : révision, nouveauté et morceau, prêts en arrivant.",
-    "Chaque morceau s'apprend pas à pas, et tes passages ratés reviennent au bon moment.",
-    "Les aides s'effacent quand tu progresses, et une basse et une batterie peuvent t'accompagner.",
-    "10 morceaux et 7 leçons de plus : accords, pop, blues, improvisation.",
-    "Presto a une garde-robe, à débloquer avec tes points.",
-    "Un rappel quotidien, et une progression partagée entre le téléphone et le Mac."
+    "Le téléphone passe en paysage pour jouer : grandes touches, une seule barre, plein écran.",
+    "Au micro, les fausses notes nettes sont enfin signalées.",
+    "Petits écrans : plus aucun bouton caché, et la taille de texte du téléphone est respectée.",
+    "Une sauvegarde abîmée ne bloque plus l’application, et une restauration peut s’annuler."
   ],
   "page": {
-    "sha256": "c071039110039c3bfbf0b243ac10fdb5896be8433654af31c825f385c34de8f1",
-    "signature": "123a5UXOXMnTtrfcdrMwbcA/ckVwVp8DPnGW7AiwUuhYuLCe6EosCE5c7uq1rQoNvmFiSMA1eN5ZpZXK7uJJDm4ednIAeVQMtmmcMRU4QjWrc7W7xmvvma6TcI8DlYLqs6xiOc6pUnTFOCZnSfcIJem+dJUlIKXRuo+h2hWwNKKUEL81vgNG2ZP5oJKKWqMKCFYmZcX+MI+bgi6V9X5fsqqRCLesCH6+urb5HLBjQTu4CemOVTBDFvIGO70/+KONtRsF0NcYItbZ0qzBege94tUxjt9Zh/+O2PJy1h6y5XbphPVVZ5zxlLw88WtKtzK1qCsIVLKpvzlC6fhbVExkfw=="
+    "sha256": "76e9ba6dabb37289a9a4ea708ed6006675122d3ad9a922fbe3c61d54a1c838e8",
+    "signature": "w0kOtWvMMC84KmyTXydsQE8qgeIje5voSbUm+WC5w3mGAS/gNiJ7c4Qp6iieKhP3/GdXeZI5hOcNn8cdapALSBlTgk6k8KfE9t0DShA8Ns+H/W6peVdhNhXlvecJbsqQSZdhqCDldrgWEusUs8f+avjM34tS2EY66YR9spN2KCGCy67OpK6m69qiG/Yo3E+KsSEdDQ87YeuO9LZFW8a60ytBznB1MPeyDFnuVJOmneEpQRlI8+c6WqVR5msvb1oCbUQIMZJl7ijvFZPeZJq++v+xMVAJvZRoONR+WijCFCLE8dlArJs/ulC/IwrVYrNOtjCvTS53tLepePKAuJGfAw=="
   },
   "appli": {
-    "sha256": "b00f631d6736583bd027d36579deb59d3ce92f43f120f03845d488cd1fefce97",
-    "signature": "0Xx0y9ApIN0knBO277SkYzwMTaC5gnDmglNRTycBsIg1u1sk/1z40/L8dtER5mz3M1PcVGV5VNOWWy0jI++tw8eh/DYOjS5+3iE26K8OlVs6sT+wZO1nzA43H8JuiMUAEkjsXVlmMqN/yqjkpIxSX1Ma7qeA2pdXzqjLeimfhgzqk+QIRcX2gtwdHeJdcYwn1qtxCV+6S8v0g1JZuYaYnFLecd9XYusxeV7VG5JhyZV1RJbFIGtVhzc9erSmEhNDsDZ0jrHkdvljggUkju6lcizRMZqj5UxzOJ4G26nwn4SxhU7zyH9cg0iGgZpkynX+HfrE9+bwc7wg7sgA2Dh4zA=="
+    "sha256": "1dafb94318d9c5e2fb46eea19b62786c3c98fee58780b1d815a9ef446d819d6f",
+    "signature": "GwhsU6i5q4olJ5qOk6wdUkvW9OwdBH9w7/eJdFL9nsPbQ1cL3tSQRVFgcXrrbT2yRc8EXAm2QMTAvwS3CZDvphSoyrwOEh4vPOM4FslNtt8dKJZM/XhlpbAYbXUwmoIF3wuw8Dkdb31jET92jyMnyiHg6OGouQg/rBhxH5dBYH20bxOPp9dUv8fvT+78DjvkhCLovV316YRqayqAp2E49OxaOBbOuV5LOvP/+DsSXH04QSnGHsVPs3k1E7Sck3UqJ/D9+7KHyybhyUWXHe6mQqDn/ia462KBiLgd2nTZdbeF/pFfuhPxfd2ahajMomVY94npU6HjG+td45GH+xhH1w=="
   }
 }
