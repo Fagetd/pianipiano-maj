@@ -1,17 +1,17 @@
 {
-  "version": "1.2.0",
-  "code": 1002010,
+  "version": "1.3.0",
+  "code": 1003010,
   "socle": 8,
   "notes": [
-    "Bricolage : un carnet pour chaque pièce (mur, peinture, ampoule, mesures)",
-    "Bricolage : une page Urgence pour l’eau, le courant et le gaz"
+    "Bricolage : une liste de courses qui regroupe ce qui te manque pour tous tes travaux",
+    "Bricolage : deux nouveaux gestes, lire un niveau et visser sans abîmer"
   ],
   "page": {
-    "sha256": "22701e2c98f3b651070f3a20a8a75eabf36c6fd6d0cad282d2ddd756dd72df25",
-    "signature": "GncN0/HuxqVz+vT3KuorpGKW/pOXXJWH5NrWPBSBOPLIfy+Fv1o77N9DNvQN31KZxrE8WO+3dwUlQ45VJpxR0urp4VmTsWPQm7WGHeax8qUBv6+cnNB6dJDc+3FBURM3TvLhYTsMKXFhBLbbYQnqb0FJjz+BN7uy0weAqh0LeCVgn3Kfee1PfomQBgR5hVNIqJ3epmXhmoSsVetyAUOcB6BuC/xbICf14ML3bswpNaITEVBB7dLLA+Kxfo05amha55FyXD+yljLPdK0ES5kAVwPWfy9l0gKD8zwbf3z0nDDXrR+nxwkkWegJdfXn2EgsnfVOs7k7+jIFrQ5tkOnSPA=="
+    "sha256": "91d3e33810606883908bd6febcc5b6e10b9a74ca697ec4b73257f3a1d539ff87",
+    "signature": "fZKOwANVqTXRlUHdZzz6L8o84Kt/E0NJina6Sh+HVcmj7bT6oNrRl4l5+jcRSrnFuCeSL9PmorB5LkiYLyGiaVPVOfPO3zUZRtQR8Cx9MzYji0Rk8krZxOlx5casy8+y5BlwQdZNmhclVB+SsYBexuhCgPYOj5psKYZgCdv8GTmJVwudmnAyYLGLlXMlHQ8cY/V/NHRRdCDJkEpwWKGZP5q7w73Wk/y+USFZQ9iWQ0kUwar/EOiGMAP3qNOKghMtkvzovD4Trrbo1sC/6I8lnZGOKR1QWBIefqAteI2hXe5A7ZNN7Klui/bg3gPj2SZczzpnV5qX1SiqmMU7VwHM4A=="
   },
   "appli": {
-    "sha256": "d41a19aeffa46cbf2d1474921964e18ab88fa59a48a46d5eb1c6d5507f726858",
-    "signature": "pJ96W3NsQkk6u5k0LgcVPlUUH0SgliTxJaGw8Vu7Y+y517YukaVGHB9jMAJxlch1L3DSvtAoCMNi6Qzl7yWG3WeezL0ArxDHotb4/0HY6aTQIfdFNbwTy14XPxYm6uz3E0mSnzxarRzXw8HxfgW62Qkfs+X0X2CcdLjzPU1MurLwaAY8ZNa/QHVAdnVNVZu0m//gAr7U7SlO5X4RpTYLS0RuVsCN3S9bh2I4FJJGYjBKx0kzv8XT8o5+0svNrcnCx7kL4Xb1QihOm8HTA0Iwnf2KUGP3VnvgwZOLL0ZZwQBt4Gi6xQVUp5fHUaVSd5DOBn4V1t1FaFs/qVhT7R4trg=="
+    "sha256": "535b21446a8c9cb7bf515359a2c2f676f7960bd9b26e2fe0d11d340ff0da3916",
+    "signature": "0Mn2R+RJkVRcvwbjCgJK1u0rz+475t3np+lpF5kNzTC0AJQgTxw0bka6vgQQkpq9qDGAQuWZdScIgp6BfQMvIibcDJ81NdwIAeexsifNxMMnV0lYjEsHT9tHqM2e0Dkhaqdi5vY20Y5e/pfgRYBwV6n+H8DW85Ts+2PcXbDBev6ojh/ussR3gDVXDDQDve4QJUfy8TPeH6uNfibJ2XHUHAllr1+Yw181lLj8MkA2BF+Ja5faVOEHdLc3FVoEc5q/951TPGH6Ln3JJYALYVaUd1AG3wmnMq65/kQ0H4N4CHQKtbnZqPUzmfyGy0WaJmrKEg5fqKXsvFPGx7Z1cMqt3g=="
   }
 }
