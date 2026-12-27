@@ -1,18 +1,17 @@
 {
-  "version": "1.5.0",
-  "code": 1005010,
+  "version": "1.6.0",
+  "code": 1006010,
   "socle": 8,
   "notes": [
-    "Nouvelle appli : Connectivité. Wi-Fi, pannes, câbles et arnaques",
-    "Nouvelle appli : Culture générale. Une question par jour et 30 leçons",
-    "Piano : les longs prénoms ne débordent plus"
+    "Bricolage : plomberie et électricité de base, avec 6 leçons et 9 travaux guidés.",
+    "Le piano est en pause en attendant ton clavier. Tu peux le reprendre dans les réglages."
   ],
   "page": {
-    "sha256": "8a40362d273518173076b90672bd981ac78ae787c4a6ecc5a0cc41218e5d7c73",
-    "signature": "K5uH4ooAeLVWFkRvahI06atqEfsniqLgbZErdQkLAP3smHVYDiJuIy7cXWp8EfXh0FrCIpHSZ0PvNya6xK42jrZYYDwBiW8TwLg7M6aIDYuibaVJR7E55KdtC1IDJH/DkLoXJ1B97iWsGR1b9oCHeY2l9tOzEVU2AOza96dI0aIWMWlAqVzlzowNCVvf+AmqwRcyHvEw3OcRTtBpYqtlEDiWOntnl96Kqese0H2w0BV37SZj5tr6Ia2rUNQ4/kDcYAyhNZUZQkKHfJP2541K0McU8xKl6dG308u+bCnyIx8WLnQhnVZ0jOw6ULcsO4t+HLOYqxGD+ccKK7G4EssKOQ=="
+    "sha256": "cb8593f823ca9cb9f8257f459b35ed99bd50050d1fd7206c8b9316c46025c855",
+    "signature": "yuJzjl2IP4EdiLXqXtPnBxyvCllcwk0CtstHYKQd0VB+GwFGENmgHiX5v1JA61+50geWsVQCuYNs9tKG7YbSxOelTo447QIiBPnKuFe25v4LtDgEyybHVu0geDPP+4KaAUESYzhUN6YtnMhTkFa82cLVwd48h102aM/InY0kxRCDJo9dAwM/TlXxj6+IyKpj/PeOVIQ7vBDONtjxV883BFW1Ki3kofWAe1w+40JNV0VwS6XCfr1Nzz1coxvPT/f1UGrWXbMBfZZKLCT4kGFI9n6qvKaSy/NxdH1j/DbgwPDUu+25DxMEZrtYc+0iu1m8Axy6bLf3unavnGAHSNFLDA=="
   },
   "appli": {
-    "sha256": "62c9ef237f58f321434a1f3afa94815e5f033456fceb3dc850ee252043fa3a17",
-    "signature": "oZnf1owZrXBSKpLBVAQeYLdqTmUvMdpY3jOWHYuJZNQbyQGdkvNTAATg0M+ms/YS8kM5d9kAtMQw+J+xppEZsGGYYztW8jR1gU7SEljzlbpxq4qa3c7+gk9Ny+3VBA7P3KbVHTbapVXALX+uyYtMmD3xNtbu4z+DkHHAhtFYuPMKnoq8HM3eG/PsLM2bMUlaegU1rnMAO6K8jL4VlO/EmbG1FLxuhi79CyaCObbmf2LrfdVNyYdNr3y5IyxdoFXa4mpxVdhtRBLFOvIkZPn50aLApMgWK3eLfRO9WI2HyX4IgE/kmPu4wpXlbo+zXbaVXQ3DrFDUqRk1Y3eLw682GA=="
+    "sha256": "7fcea74448d41457b94723cd07878d33082b9a60ce99d85d5fe670a8a43751a4",
+    "signature": "NLieBcYnjOE8EfIAye0GBMHEElLsM9OgFjr2aBlB3JdWxmyilM5F3V+m3e1O9HO2uC8x3hAC8lHnqC8cA/QuE48twi9Od/vRqwcrrGTnpYKRawIzKQXCv9DU1ntAPkdOaphcix1z6+of/ZlHGYAZm0vv2BuMOywKu485JdC7FKHjedkwwm6LS1j/UivYGXjuIKvATYqDwFJtvAVT12LBP/IxgMzN/Z89pn/SaOZok+ej+JE7PcPNWW4ilSqKeQujilDM9uLSZjlYNQUaqbgCZZtRUVlgAqMHSHYTSLGxDmRfvdkSzB1cFezRSLglKpEtltfiniMJt/YPeY0TzjERiw=="
   }
 }
