@@ -1,19 +1,16 @@
 {
-  "version": "1.13.0",
-  "code": 1013010,
+  "version": "1.13.1",
+  "code": 1013011,
   "socle": 8,
   "notes": [
-    "Tes 5 minutes du jour : trois petites choses choisies pour toi, à cocher dès l’accueil.",
-    "Bricolage : un souci chez toi ? Touche les images, et trouve d’où ça vient.",
-    "Bricolage : toi, ou un pro ? Trois questions, une idée du prix, et quoi dire au téléphone.",
-    "Bricolage : ta maison dessinée se répare en même temps que la vraie."
+    "Urgence : tous les choix se voient sans faire défiler, même téléphone couché."
   ],
   "page": {
-    "sha256": "ad01ab30dc26f7ebf28c846667d5193c41a56e467b52224f294a94c9c11f5f67",
-    "signature": "FMxuzSBays+5Nn2UFqkZ4IQwP978nUnfu97hbJ0mqtF74w9jjpk4e+H3xTFkMAT70DNZSWQqOIzAeHZ977JDgqrbH/fn3eLSqo76hMZs3veDc2Aq77oRprYWPxeEOuWRIrGNn99uGlS/kCPFIUzSWDBAFP7MFx/Q1wlyZi3JucADL+am/lCT1YheHuLJcg/7O1CgLmdoZj6TeipfP7I8jjFFwsueDOUBh20nn4nrrmpnM+Y8nuRfbqDfIFMop0tYTsQaJg1ua+lnPdairbiBm+AlphNWor33NgUCkqhRdgnoOnT+HuOeOjheviTy19TlyxpfXIkN5YUcuH6gIspSmA=="
+    "sha256": "3d864cf954ad8f47f3fedf52b04dcc31a7927ede1be07ed156637bf1fc061dbf",
+    "signature": "G4joCY3MpqWWONh7wzcoiKmNtKrWrt9sKF/+MKQSTE1Z5YL7NASSEUyl8OVmBR45Aev6CiEHxyfTnB7SDwoLoJKvSwZ20PsRB5E1PwVLfLvjmxp+I/e1ip/q5WhhDPDsHqyomjhIa4RpY0QPPL4JCXbW3gIxwYiHyDTBXLOAM2WzKOqNiwUK8sQj5KzFrEf78UHvX/sDf6lfsCiz3P1aGkdGqsthwToOPshrCF2UO2bE4Zn/bLR6R1pLhBAqMzJLmi6KIp4QRZ8tu+2FypTnn98ugXUO+VtVNZeDcdreKF1rUg6SY+/hkDdXjz2VlvBkQDeVqfQXf67SwGirDwJwKA=="
   },
   "appli": {
-    "sha256": "fbb820b0dfb4a2d078430d14b356584240011eae8431c4ec5988761ef917f6d6",
-    "signature": "n/Hckq+BilnscWGR/gyuFHQR6QgXuVamBv+eZSW6hZEGQjLiapYB2wKdsdEvkPv+PpNZbcPGS9bb7wnTk5khYhN+IzHrbkQbf0tMvL70ud7PSrtg40mgqwZHh23Tdf2OhsbjNBIXKXkQe9cAF+aTgui4oST9IjCozWpxuIGFWFhZ9fOILusarkiA3hMeacwEjQ3la4Fcq639XIeWNXIakbwQo3KF42upENdWyXIajH+dsZjc1YXJM1ifgorQvC/5crB0pUOkzBfKGUysi8lkjh2Jqr1huynfD+3CZE9ZebhyMQaCyYrZ+zXAy31N7JiDcrq7kLPoZbheSSLEq6ENkA=="
+    "sha256": "50e154d7fd65e2d0f2e96e24489d74a16a9ccbc6c962c19bddfc17f40ae85b7b",
+    "signature": "SaiQSDf82PzdBgzBeNafS5wRToO30A3nGeWelqFfACuiIo8e+yKNXGkYtDpEndDejczzqJTJ4QTqTllvxpIPKs0OoiiLL3GILtSNLBHMJiFRKcJSANheA9jYEID6gQe6vvB1eEhbyUaJLR9yRAihnHBoufby33uMmOEr6pwMjfHYfl4ulIaDrQ7wT4fo3Ewkmu7Qp937irGcEEY7yJR8WVm/oYzVwHwAg3wSuAVSwuEokRfha4TvYSR5KGdb2I68hDWJcwc7Q2UnDnwrtNXEjRJhCUQ53ETMGygY8suQMemk9JEEa41YC5ol1ifKhXvvSaNHC9g12hTk8JOcEjxn8w=="
   }
 }
