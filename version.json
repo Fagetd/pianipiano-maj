@@ -1,19 +1,21 @@
 {
-  "version": "0.3.0",
-  "code": 3010,
-  "socle": 4,
+  "version": "0.4.0",
+  "code": 4010,
+  "socle": 5,
   "notes": [
-    "Le téléphone passe en paysage pour jouer : grandes touches, une seule barre, plein écran.",
-    "Au micro, les fausses notes nettes sont enfin signalées.",
-    "Petits écrans : plus aucun bouton caché, et la taille de texte du téléphone est respectée.",
-    "Une sauvegarde abîmée ne bloque plus l’application, et une restauration peut s’annuler."
+    "Trois niveaux par morceau : facile, normal et complet.",
+    "30 nouveaux morceaux, et chaque chapitre finit par un concert qui ouvre le suivant.",
+    "Jouer à l’oreille avec Presto, et un échauffement de deux minutes choisi selon tes erreurs.",
+    "Bilan de la semaine, classement entre joueurs et morceau défi.",
+    "Import MIDI amélioré : mains séparées, changements de tempo suivis, version simplifiée.",
+    "Sur le Mac, une vraie page de partition. Sur Android, un widget à ajouter depuis les réglages."
   ],
   "page": {
-    "sha256": "76e9ba6dabb37289a9a4ea708ed6006675122d3ad9a922fbe3c61d54a1c838e8",
-    "signature": "w0kOtWvMMC84KmyTXydsQE8qgeIje5voSbUm+WC5w3mGAS/gNiJ7c4Qp6iieKhP3/GdXeZI5hOcNn8cdapALSBlTgk6k8KfE9t0DShA8Ns+H/W6peVdhNhXlvecJbsqQSZdhqCDldrgWEusUs8f+avjM34tS2EY66YR9spN2KCGCy67OpK6m69qiG/Yo3E+KsSEdDQ87YeuO9LZFW8a60ytBznB1MPeyDFnuVJOmneEpQRlI8+c6WqVR5msvb1oCbUQIMZJl7ijvFZPeZJq++v+xMVAJvZRoONR+WijCFCLE8dlArJs/ulC/IwrVYrNOtjCvTS53tLepePKAuJGfAw=="
+    "sha256": "136671f830a502af1c7724a004e117fa39ad4384f6bbf413d690c468b99757c7",
+    "signature": "Dh2CVb3d7DEZaVE6riDj9Cb8l/NA22ofPDpUdUqIMhPM3PPm1FcBVzyYp/MAIiEf/5Jywl8+yNfGxkjMfnFD5uF2XRiD6RCPw8eji9Sutr9TJss177tLNCZ3vF9xN3UZGxt1k7fFWqj6YVBliJ+LbxISDdIT+mU8BMy0q1hTft61oLUPlS3HqejPcCIPzi2uSO0Z65OOGAuKNEpVup8wF57DRZOPIyIiO3cdaYWH7vZpyUKQj0uxuy2TOlKcZidDveCZGNVve97LnEiHUTB1U6tSad2r8o5Oa/j8fzpb48ZUKDEYe+HLnKOZsbE/BQskWNdGpZYOUbR8icLX9CW6eg=="
   },
   "appli": {
-    "sha256": "1dafb94318d9c5e2fb46eea19b62786c3c98fee58780b1d815a9ef446d819d6f",
-    "signature": "GwhsU6i5q4olJ5qOk6wdUkvW9OwdBH9w7/eJdFL9nsPbQ1cL3tSQRVFgcXrrbT2yRc8EXAm2QMTAvwS3CZDvphSoyrwOEh4vPOM4FslNtt8dKJZM/XhlpbAYbXUwmoIF3wuw8Dkdb31jET92jyMnyiHg6OGouQg/rBhxH5dBYH20bxOPp9dUv8fvT+78DjvkhCLovV316YRqayqAp2E49OxaOBbOuV5LOvP/+DsSXH04QSnGHsVPs3k1E7Sck3UqJ/D9+7KHyybhyUWXHe6mQqDn/ia462KBiLgd2nTZdbeF/pFfuhPxfd2ahajMomVY94npU6HjG+td45GH+xhH1w=="
+    "sha256": "7569aa9d164f80bbc56dbde15da88cc3d9c26a57dd41c8f41018c41bb8a955e3",
+    "signature": "uswRFghWuBBOrk9IShgnY4mI/cDgus2PtNiESsYxZBfnrQy5D/CG996Pbra5aCrCcIT3wgD9Svk9gnmlGP4fuDqEra+ncyigEeIZrD2fziWP7cGPQUYmcNRAfeiOcJCFDFw1L3G+JmskkK89pUaWM23XEJZ80yEsrGiKLockUm3Ursfr9WQZ5TY4/atrKw0f7e1gNwmwNF0UNgidCAr/dRYvkhAZ8Poh1HZlwmnEZYzXn6lheTD9ceWdCeUFXcDgoKmOhV0EawW+tnwytDS4B0am91TyKbu9gS+akod5LHe9fNL2qOBxbBOjWoAQqla1Oasep/Vs9WHSjYseOEfr9Q=="
   }
 }
