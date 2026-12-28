@@ -1,20 +1,16 @@
 {
-  "version": "1.20.0",
-  "code": 1020010,
+  "version": "1.20.1",
+  "code": 1020011,
   "socle": 8,
   "notes": [
-    "Panne mystère : huit pannes à la maison, un coupable différent à chaque partie",
-    "Le dégât des eaux : l'eau monte, chaque minute coûte",
-    "Un objet, un voyage : suis ton jean, ton café, ton téléphone et ton chocolat sur la carte",
-    "Et si… : change un détail de l'histoire et imagine la suite",
-    "Le fantôme du réseau : quatre enquêtes sur ton Wi-Fi"
+    "Un objet, un voyage : sources du tee-shirt et du cacao corrigées"
   ],
   "page": {
-    "sha256": "5099fa1cba8cb5889fa70088e05b8a9c9a6e6075013572a4c15a0959f3d57868",
-    "signature": "n1yDSC3cExwngX3AFsRFzWjcXfxF2ICc0vvuk9gzgbeISgFiMtajQz3D6lpW8BsBZoZfTDyFb/USupbRTMDQ4d+slOYGDKfaOXjeA8Sbxwx5CG+WwItyvYaTRw1NeEUELQZmNVa5DT+Zdu5/YjhLBSQX3Ilc4VQ5mRi+hLUiIMUXL9GN3W7j2TfpmMEQssCLWMLwMPKlYmW4waoPWu4tV+Bahfq1cesRNYORkJcvpL+7SMnEgue3PAA/TJQ9vnbXwnc8cjq78l2qXR1hMN2SbNGJXdht/fvBRH+kvOskm4p5yxfTaf/XBIfQky2CI1R2jUkE23MF6VdkN2r1wUOtAw=="
+    "sha256": "73b02994aa28071a7bdd33a16b4cd5721708715f444fadf26f43ca4cb6264221",
+    "signature": "Dfy/Stn4Ne+xPidoKOk2OgLfDj4rb6Ie1GuO54oNGVbU/kTnogwPpJ3evVmUmM6l7Edd5ix9vNWvKF0LTQXu17mK6NsnMTXTTwlI+Sw8vBrGXqFveKSw/oyhVkHou6zy0yxW7xthGIS3irlbYtJf+pARyn48LOYosicJbnNJ5dcp6JZ9NilkuNs24aElNxjgwx3hp0vviyB+NVSMV7WvyP7drshyZqpfESbfpM49F3kqkeVXXoF48iLRTzP1mg5FeY7LWDvp/ZbfG4BSGQwjwns0xrVFMn9lWD97Ylv3Krc8uadTILzjtpC5cmWX0XJTMInuahoA2MQQzKmXxxrITA=="
   },
   "appli": {
-    "sha256": "bf6e40076704c4e3178c75b3cbee1671ddbec976a8e49643192074de2029da2f",
-    "signature": "G8iydqIuvvMOs695ZeOdyVenF7WQKeLPgcyO+zbTp3cUou2jlY5giMmuroK9ZjE8diO5+i3LyK+cGw+w+IxyjbobdrAzbGBfN4j6awZXHuDxmj4Wyz/gIPUyN56RS6SunbRIQeJgQgJP+6Zf48NVBv8KOoVMjqT4c0rINSzTSS+0hXtybc3MZq7ucMCT4WMgOpiaoMWWo2btJUGeg3Ltbq+MLP4rDUpdIPp6ew1/Ekqs9raa+bVB8YLl4gjb8G2Ue0vdlqXKv3ewC7uDPy7SpcbtzbNIqvDmYxMv6gDkQ4xhQDMWsBMrdSR/GOJs3cpEjtK/Qp91eeQ//Ze3QoGWDg=="
+    "sha256": "2891e28b4071ba7601140625eb708bb7233ae52656ac95904cfb028413cd069b",
+    "signature": "aZXEI4dzMV1NqMKeeeGuZ2lR9AlUw6+gyF1o+ZqQfQFFdIJSKQvkt7toEXExaRNE7PmpFWhXWwhi76HX+WuKcAzyrT0EK98zHQuojLgWzyvj0TvQa3A9SFbRtA2mPa/VGemKz9jeyrrdpDtePrvVz0HahFGb+wNQtACgUjK0vy6HiTTTpLNyb7OJ0tnInH5k7VbKLvHx+MGp/cJwvxuMfL92WYooa6Zkvg5WnO6gDRiHBuDr5vfkDi77B2mOYMyKGFz14Ef9SxfsQYmKF608VxF3sLvjtCYJUICwSQRgCqXX+jY3++p085gFL3htH1iLe7HZLY2cyiMHrOf8zglb7A=="
   }
 }
