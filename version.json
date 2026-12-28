@@ -1,18 +1,20 @@
 {
-  "version": "1.16.0",
-  "code": 1016010,
+  "version": "1.17.0",
+  "code": 1017010,
   "socle": 8,
   "notes": [
-    "Histoire : 28 nouvelles leçons (France, États-Unis, guerre de Sécession, 14-18, 39-45)",
-    "Nouveau cours : Anglais avancé, avec une question par jour",
-    "Nouveau cours : SEO et GEO, pour être trouvé par Google et cité par les IA"
+    "L’actu expliquée : tape un mot des infos, reçois cinq minutes de leçons",
+    "La grande frise : l’histoire de France, d’Amérique et d’ailleurs, en même temps",
+    "À ta place, tu fais quoi ? Onze décisions historiques à prendre",
+    "Anglais : huit dialogues où tes répliques changent la suite",
+    "Un duel contre un rival à la fin des chapitres, avec un badge"
   ],
   "page": {
-    "sha256": "8b98856584fe90c6ca57dd221c853bd8565ae8adb780da3d9734bceb1d849fa9",
-    "signature": "g+bB8Fc6EBD5YrkQZKp7jq3sSOQE5IokX8h6iTTyaRsuim6vZdwPaKiyKz4WrXT6McUljmOEXWUQGRkrH1BqUIIuD9VqmcuCzTbPqoAqscXbvKPhdY0AM/4NgE6M7s07tVadFSBbmfNnciId5pciLfh9T1rzDFdbFyGj3qdHSiOA3oSNMOfuM0euuiEVCxE2oZKkAlQtw3ajfuRkjdPXYdUIPSz3wSVAxn3QlbGnASazCpCtShNE/9yu02m6+Sv8je2iiPG9RHrmrmf3RPcHe0jP7uDFFUl0ZucRetbOZVPU0duKbThUoIJEzhSfL9mW6/iTP7yD3p+/mpYQ1AHWsA=="
+    "sha256": "a8a66536b07c3c6ce5d14255b9c5cba18654efe7195dba6cf4b7e52ececa1bd6",
+    "signature": "0RSOmondLt+fH5SLtqFf2WEAiH8sUQDwlYJUbfiHi6cFYfgQiZzPBjU0OFejMYoi2RkmpuHtWM2zIY7lxs3qo7F6hw/Ryy5KIP/ApVJpqnFMtBuH9ov6ZxFtB7Ddpl6N9bCA/PH3QCbSojVXssz+Mn+5nToBEqJfCNhIxso4EwCOcR/1bHj+2vZovJZl9DooXilWpPn5W/S1k3HHReQ+blFJ4r2mIqrjiDf+/ISRdloC/uKV5ypnRONGs19ZPE+it8Z0YvVVpXt//xdMpFEETN8Jt7ky4jTUqIn0ziHPmju0gpoxZYHCq+zaizY1QuX8g9Vvwoztb1MiG1inM+yhZw=="
   },
   "appli": {
-    "sha256": "59cdc7afc3e0e270073c1a7f43d3f10f46e87f8fa3b0b823ba11092179e2a1e4",
-    "signature": "DY+qqRwCq0G3gNHMEZocLjrRP75pmgO9ZOpD/Yb5rkh7gO42cDwZ2SL4k2lps/0g3Z25OwSytYEvOzGMgZNpuj+f2jbtmVvAo4FPShMgxXdiozjpwIpUIISDW0tIz2XYyfCvf39IpoHmi3ksnEyh0aJ8z/hjv+mKgDMRAF2wcxUxk8DZm9FReNfjcLhQNzYijWry6ZOUEvXWX9uy44JbLEqtTgXYBatw51wSYau+E1LhyZBF6oICYHyJbCYjlEcTXJUUFDMhMJdb/uOquuTT8MpXuCX52WbG9HXlp7Tzcxs6JtHbxpyesajWhs49We7lE/GbZlip229SQEPelIgxdw=="
+    "sha256": "03ddda2e38d7b8171300da90b3d61a42b025e01ecce575c5bd7ae784c791f794",
+    "signature": "hUxSUM/EgJcKOVhdxfZikRWq+6OgQ2e/K/7YVmZSyb0S6N/dug6A2wEO8qoUjiJttaktCzh6+/Yb1w8ydjX6qg+O9HpjHlv/DtozJ1hnHJ/0OS83qbFUJ82AhXGVgiyp+SUg1yPbwgotJHlOs58dEizfzAAJd+5slJDSNCBD18T1GwqymVcPSqRc2GfetVrGEpHT3B0+FvopbqXlz2rfZnPLzZUndUBOfiN5Irv/OvZSwJEqp/A1+DCNCgIEFtPBqw3EVW0xrUn6SVrouMNc9sUAW59VN6K1gOWdEu6ciTuJIoawDPucxRJxbcZdlUQTlUGRrCKVMnjiPBTrwnrjSA=="
   }
 }
