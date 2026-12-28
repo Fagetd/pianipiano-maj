@@ -1,16 +1,21 @@
 {
-  "version": "1.13.1",
-  "code": 1013011,
+  "version": "1.14.0",
+  "code": 1014010,
   "socle": 8,
   "notes": [
-    "Urgence : tous les choix se voient sans faire défiler, même téléphone couché."
+    "Culture générale : beaucoup plus de leçons, et de nouveaux rayons, dont ton argent, l’histoire, les arts, les religions et la vie quotidienne.",
+    "« Creuser » : quatre écrans de plus pour comprendre un sujet en profondeur.",
+    "Bricolage : consignes d’eau et d’électricité corrigées, surtout le luminaire, la prise et l’interrupteur.",
+    "Urgence : la recherche te mène d’abord au bon numéro ou au bon guide, même avec une faute de frappe.",
+    "Révisions : une notion revient trois jours après une réussite, et le lendemain d’une erreur.",
+    "Nouvelles leçons : convulsions, allergie grave, et la fin de la 2G."
   ],
   "page": {
-    "sha256": "3d864cf954ad8f47f3fedf52b04dcc31a7927ede1be07ed156637bf1fc061dbf",
-    "signature": "G4joCY3MpqWWONh7wzcoiKmNtKrWrt9sKF/+MKQSTE1Z5YL7NASSEUyl8OVmBR45Aev6CiEHxyfTnB7SDwoLoJKvSwZ20PsRB5E1PwVLfLvjmxp+I/e1ip/q5WhhDPDsHqyomjhIa4RpY0QPPL4JCXbW3gIxwYiHyDTBXLOAM2WzKOqNiwUK8sQj5KzFrEf78UHvX/sDf6lfsCiz3P1aGkdGqsthwToOPshrCF2UO2bE4Zn/bLR6R1pLhBAqMzJLmi6KIp4QRZ8tu+2FypTnn98ugXUO+VtVNZeDcdreKF1rUg6SY+/hkDdXjz2VlvBkQDeVqfQXf67SwGirDwJwKA=="
+    "sha256": "976d4e52e35319398b8b314dc60e5b37736d1afcc24ebe1fd3c8e28f3e8adcac",
+    "signature": "DM+BgaFNtaVCAEciQodFc8dWNF3mRq2mIqwn+m2LLnnZHSTj2QK9f0rf/mkwdJcBskRmjazd42hHmQD7EeRDFTK2dPT7MhRjk/fx2qdoH8hxWdGxEtwiSb99cR97kL/HnpTwdw03Tc+TbvI4u2+3o3w26Pl1ypk41tGpjAvI1gh3H32EFd/eQ7NBATCC1KfN9kN8xnbsXE7LHnX9l3JIdqVpkK9Px8qProK+Il0B6zyeKcvubC6ekKW0caFP6f349BFKwTQAmbWZqeYdvzAJPZUK9FCvuf5puuo6fOlrhCHEsmMm78sck1sSTuaJlrYeVe0g70KO/nK7duLCgGUUYA=="
   },
   "appli": {
-    "sha256": "50e154d7fd65e2d0f2e96e24489d74a16a9ccbc6c962c19bddfc17f40ae85b7b",
-    "signature": "SaiQSDf82PzdBgzBeNafS5wRToO30A3nGeWelqFfACuiIo8e+yKNXGkYtDpEndDejczzqJTJ4QTqTllvxpIPKs0OoiiLL3GILtSNLBHMJiFRKcJSANheA9jYEID6gQe6vvB1eEhbyUaJLR9yRAihnHBoufby33uMmOEr6pwMjfHYfl4ulIaDrQ7wT4fo3Ewkmu7Qp937irGcEEY7yJR8WVm/oYzVwHwAg3wSuAVSwuEokRfha4TvYSR5KGdb2I68hDWJcwc7Q2UnDnwrtNXEjRJhCUQ53ETMGygY8suQMemk9JEEa41YC5ol1ifKhXvvSaNHC9g12hTk8JOcEjxn8w=="
+    "sha256": "f74c5c24801fcaa9e7d34f24b652026d5999a537ae298524ae5df6975c517caf",
+    "signature": "Mok3iY+F9E7gW5pNtaUQ8vFzPueHUdehkIGsjov3Mt5y5RHpJux2CTTvZb34H/k6GxEy7Fg5zhtZit+mQQ+PBJLOFtJXRGrZOvZm2Vlm/GafAvk9rHXU+EE8SCt5338T5PREU4aAXmRrHiGPTWx3lEm5289m8mNMW7VzlnTu4bT8mhv1kPzSXVcQU2tnUi/82L74U3BtnNqjRxuonZA+FPVMWSnaYD8lrWf/MgBJaW1sxGXHrn0OqWHk3KVVjjA/9jxzfIroh02YY4UbOXDoKKBXOv5JBvb3BCyl8U5ez8XKgpheQ0mIfx857bjG0Gb0NWoYJAFXyuduv3wqlES2+A=="
   }
 }
