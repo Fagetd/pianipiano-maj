@@ -1,18 +1,18 @@
 {
-  "version": "1.15.0",
-  "code": 1015010,
+  "version": "1.16.0",
+  "code": 1016010,
   "socle": 8,
   "notes": [
-    "Bricolage : neuf fiches d’eau et de chauffage, du flexible sous l’évier au radiateur tout froid.",
-    "Bricolage : quatre fiches d’électricité sans toucher aux fils : LED qui clignote, tube néon, radiateur électrique, volet roulant.",
-    "« Un souci chez toi ? » mène maintenant à ces fiches."
+    "Histoire : 28 nouvelles leçons (France, États-Unis, guerre de Sécession, 14-18, 39-45)",
+    "Nouveau cours : Anglais avancé, avec une question par jour",
+    "Nouveau cours : SEO et GEO, pour être trouvé par Google et cité par les IA"
   ],
   "page": {
-    "sha256": "af8dc873cd432058ab58038603d3444f0e91ddd4b04efdba099a91cdd6876eb9",
-    "signature": "DIaSNVMGbOS75nzpFXNELHjLIuOV6GcC1SbBQrrS5zQt4faTWeJh+avyqVaQGxjScdOGlwJ97Pp30VLCuGs7uaBuY0ahpM1I5Wtr2p7yAlD3iufioI1XMI0Qy2BmB6czn2a9q9q15CkXxBWY2iD42wDdu/ajYcPhdV37BaTI8hpYB098I5kGF5FoFgK8nedIk7FyzaTp1buxpYn60i4RHHNSrFff142PlV0BXKWK1R10SKH0PdOziEj8bLym9Tjh5UVEgmyoh3E70GOAyavPrqJx3cjUpYJBZ+A8IQH9g2DSaX1GCnMU2q5rLIeEos1+N1DcCmS7C5VPPHg3gk+a3w=="
+    "sha256": "8b98856584fe90c6ca57dd221c853bd8565ae8adb780da3d9734bceb1d849fa9",
+    "signature": "g+bB8Fc6EBD5YrkQZKp7jq3sSOQE5IokX8h6iTTyaRsuim6vZdwPaKiyKz4WrXT6McUljmOEXWUQGRkrH1BqUIIuD9VqmcuCzTbPqoAqscXbvKPhdY0AM/4NgE6M7s07tVadFSBbmfNnciId5pciLfh9T1rzDFdbFyGj3qdHSiOA3oSNMOfuM0euuiEVCxE2oZKkAlQtw3ajfuRkjdPXYdUIPSz3wSVAxn3QlbGnASazCpCtShNE/9yu02m6+Sv8je2iiPG9RHrmrmf3RPcHe0jP7uDFFUl0ZucRetbOZVPU0duKbThUoIJEzhSfL9mW6/iTP7yD3p+/mpYQ1AHWsA=="
   },
   "appli": {
-    "sha256": "83881f5da5f3293bbc90636d0b5e7e7fc9488dae11caa53b209fc54c01c06fb7",
-    "signature": "H1MK7f26eG5ILuReh5XXZV/euHBWRrjS4Q7GcZpHN+3Z5eXeySUgcZo4XNT5FiRAZNyrNUCdddxoWb8yf7QIVRnCC3y2ZUAUETH4KkHZCBGvNwqsTDKnhdXbzF57D15HS8fc3n6kC/fw17j+6f1rBrOvMnoFIrTG27tksAp9SlwQZpYrh4wVZ4TuEpXPpCDzWjr0BMD/tDKGpLuk50CC5PIT4ZIbGxiQcoQUfAA2LtjubBFLDESb7lQ37U35Vp+982qX3fHl1EsUBkb4MaaZbcJBFN/YgMNpWNatGOAz63NU519VIuh8CqgDxJ8vT6rZpfZ8MOsz3sd28oc2KSUaHQ=="
+    "sha256": "59cdc7afc3e0e270073c1a7f43d3f10f46e87f8fa3b0b823ba11092179e2a1e4",
+    "signature": "DY+qqRwCq0G3gNHMEZocLjrRP75pmgO9ZOpD/Yb5rkh7gO42cDwZ2SL4k2lps/0g3Z25OwSytYEvOzGMgZNpuj+f2jbtmVvAo4FPShMgxXdiozjpwIpUIISDW0tIz2XYyfCvf39IpoHmi3ksnEyh0aJ8z/hjv+mKgDMRAF2wcxUxk8DZm9FReNfjcLhQNzYijWry6ZOUEvXWX9uy44JbLEqtTgXYBatw51wSYau+E1LhyZBF6oICYHyJbCYjlEcTXJUUFDMhMJdb/uOquuTT8MpXuCX52WbG9HXlp7Tzcxs6JtHbxpyesajWhs49We7lE/GbZlip229SQEPelIgxdw=="
   }
 }
