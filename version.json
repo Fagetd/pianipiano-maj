@@ -1,20 +1,21 @@
 {
-  "version": "1.17.0",
-  "code": 1017010,
+  "version": "1.18.0",
+  "code": 1018010,
   "socle": 8,
   "notes": [
-    "L’actu expliquée : tape un mot des infos, reçois cinq minutes de leçons",
-    "La grande frise : l’histoire de France, d’Amérique et d’ailleurs, en même temps",
-    "À ta place, tu fais quoi ? Onze décisions historiques à prendre",
-    "Anglais : huit dialogues où tes répliques changent la suite",
-    "Un duel contre un rival à la fin des chapitres, avec un badge"
+    "Des questions plus claires : le thème s’affiche, et chaque phrase se comprend seule",
+    "Bricolage : la maison en panne, le mauvais devis et le rayon",
+    "Tu gouvernes la France : douze mois sans tomber",
+    "La carte du monde à explorer, avec 52 pays",
+    "Des deux côtés : le même événement, deux récits",
+    "Le fil infernal : partager, vérifier ou passer ?"
   ],
   "page": {
-    "sha256": "a8a66536b07c3c6ce5d14255b9c5cba18654efe7195dba6cf4b7e52ececa1bd6",
-    "signature": "0RSOmondLt+fH5SLtqFf2WEAiH8sUQDwlYJUbfiHi6cFYfgQiZzPBjU0OFejMYoi2RkmpuHtWM2zIY7lxs3qo7F6hw/Ryy5KIP/ApVJpqnFMtBuH9ov6ZxFtB7Ddpl6N9bCA/PH3QCbSojVXssz+Mn+5nToBEqJfCNhIxso4EwCOcR/1bHj+2vZovJZl9DooXilWpPn5W/S1k3HHReQ+blFJ4r2mIqrjiDf+/ISRdloC/uKV5ypnRONGs19ZPE+it8Z0YvVVpXt//xdMpFEETN8Jt7ky4jTUqIn0ziHPmju0gpoxZYHCq+zaizY1QuX8g9Vvwoztb1MiG1inM+yhZw=="
+    "sha256": "b373ab69fbc55c408998b79d8bf26c4a4f8236987062b0d41741235db87961c2",
+    "signature": "3ISIlBVK/+aZFtBGtubOlLxRwjSfGom911KYknJs27iCSfAePYZF25sUaCV2atkchc0iyfnAeeSh8nMXQZbvX/W5TOv6orN3rPnNeS04+J3opm1S6Xq9Gbndq1/rcA3MoJHSNr9yv3jb5uFDhwkMKUyhr375OjsOJQTg3yPwrQsdQXqFlhc2DhvZEXxl7I9qGAllbo5chpW1vvwxhkfeCnH3bq/yZuJFEY7CP3r9jksHwf4QWIQp+B31zt1TG03jz+1uUtZ6+TLAemUr0lVAbAGI6Itd84E72gkdZMSPfSp6kt4+isgc2AXyTuSr98HWAIi2vdS1mJ1+1moQGm2AQA=="
   },
   "appli": {
-    "sha256": "03ddda2e38d7b8171300da90b3d61a42b025e01ecce575c5bd7ae784c791f794",
-    "signature": "hUxSUM/EgJcKOVhdxfZikRWq+6OgQ2e/K/7YVmZSyb0S6N/dug6A2wEO8qoUjiJttaktCzh6+/Yb1w8ydjX6qg+O9HpjHlv/DtozJ1hnHJ/0OS83qbFUJ82AhXGVgiyp+SUg1yPbwgotJHlOs58dEizfzAAJd+5slJDSNCBD18T1GwqymVcPSqRc2GfetVrGEpHT3B0+FvopbqXlz2rfZnPLzZUndUBOfiN5Irv/OvZSwJEqp/A1+DCNCgIEFtPBqw3EVW0xrUn6SVrouMNc9sUAW59VN6K1gOWdEu6ciTuJIoawDPucxRJxbcZdlUQTlUGRrCKVMnjiPBTrwnrjSA=="
+    "sha256": "8e253c38bb384b5a42569e63f447a631494255b1dff2c713c25a158048c118a4",
+    "signature": "0x4uybU41W0BuF5xZFILiuc+JxmmoOW+4mLNTHfaZwZdz4K7UEgfStYkdKA+AHu6QoEIZKyAg+i/ZC/jB9MAAhcOhO0p08cW42gz79G3loGXx0GzepTxtCrhOqSKubJ5/5iIY51JlcHI0Cl5kQtOoQXrNIw26a1lhVPmxoh6nxCx+QIvyloT0oi/LhCUQ98RCxJg6rz83uDDNHT3aQwIqkp2hpfjBNaJwOzyU6hrtX6Ief3zI8uzF5U+A5oV2wJqRAy+2Orf4lQPUVDaA27MTz+8yQ0jYcnCfNBn72J2rgvyiqd6hKb7Ao+A9msIe5Gps4UvOol5f9SQNRiGr+O+/A=="
   }
 }
