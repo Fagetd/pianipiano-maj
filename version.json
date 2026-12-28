@@ -1,21 +1,18 @@
 {
-  "version": "1.18.0",
-  "code": 1018010,
+  "version": "1.19.0",
+  "code": 1019010,
   "socle": 8,
   "notes": [
-    "Des questions plus claires : le thème s’affiche, et chaque phrase se comprend seule",
-    "Bricolage : la maison en panne, le mauvais devis et le rayon",
-    "Tu gouvernes la France : douze mois sans tomber",
-    "La carte du monde à explorer, avec 52 pays",
-    "Des deux côtés : le même événement, deux récits",
-    "Le fil infernal : partager, vérifier ou passer ?"
+    "Une vie en 1900 : trois destins, de l'enfance à 1945, où tes choix laissent des traces",
+    "Le bras de fer : caution, colis, forfait, assurance, garage. Apprends quoi dire, et repars avec un message à copier",
+    "Lost in London : une aventure tout en anglais"
   ],
   "page": {
-    "sha256": "b373ab69fbc55c408998b79d8bf26c4a4f8236987062b0d41741235db87961c2",
-    "signature": "3ISIlBVK/+aZFtBGtubOlLxRwjSfGom911KYknJs27iCSfAePYZF25sUaCV2atkchc0iyfnAeeSh8nMXQZbvX/W5TOv6orN3rPnNeS04+J3opm1S6Xq9Gbndq1/rcA3MoJHSNr9yv3jb5uFDhwkMKUyhr375OjsOJQTg3yPwrQsdQXqFlhc2DhvZEXxl7I9qGAllbo5chpW1vvwxhkfeCnH3bq/yZuJFEY7CP3r9jksHwf4QWIQp+B31zt1TG03jz+1uUtZ6+TLAemUr0lVAbAGI6Itd84E72gkdZMSPfSp6kt4+isgc2AXyTuSr98HWAIi2vdS1mJ1+1moQGm2AQA=="
+    "sha256": "1409ba57aeedcbd4f5e29082b89fa1190c6f99c63e6098b181a6739eb19e4f2d",
+    "signature": "RCpwchEVTD5pr09DwpcV982RXO2qo0ETaByT+d9ILaCdTkxV3R4xyzWB70qHq6JTCPDXUN5XoblgSSJcgdVs6bhJFp0QMl1+0Zc/ndsTEPhYuFQJ2y8qNsTveQAjmsKPHIYjTfN/IkW7h0wJBNf9H8pY8F7304YUaNAjTXpHP7bvavJrvu2h5hWEGUnzlRETbxgMRbZ8Jzg/rKLXjlNcypvIRUVQLXKH1W6h67vgPR8vAqzMCkbzsvzCE5+5SocQ3OxUMWYg9XIg0ti2WZnUzomiDMXc1uXh4yMwd3z0nT6hgFPBeOY7GTetdlyDPJ6NHQSIbL1Igo862ZUC3I2e+Q=="
   },
   "appli": {
-    "sha256": "8e253c38bb384b5a42569e63f447a631494255b1dff2c713c25a158048c118a4",
-    "signature": "0x4uybU41W0BuF5xZFILiuc+JxmmoOW+4mLNTHfaZwZdz4K7UEgfStYkdKA+AHu6QoEIZKyAg+i/ZC/jB9MAAhcOhO0p08cW42gz79G3loGXx0GzepTxtCrhOqSKubJ5/5iIY51JlcHI0Cl5kQtOoQXrNIw26a1lhVPmxoh6nxCx+QIvyloT0oi/LhCUQ98RCxJg6rz83uDDNHT3aQwIqkp2hpfjBNaJwOzyU6hrtX6Ief3zI8uzF5U+A5oV2wJqRAy+2Orf4lQPUVDaA27MTz+8yQ0jYcnCfNBn72J2rgvyiqd6hKb7Ao+A9msIe5Gps4UvOol5f9SQNRiGr+O+/A=="
+    "sha256": "6301ae65e7b88b20389734938ae0031cf9bcef2ad46472e47a185a3eccc0c2ec",
+    "signature": "f5fT5KvMwTSRC9SngamJtpgTfCs7C55lKd07HzRCcJa6ChH4+g6uC0d402/++5L0AaCC8GoZB02ZK1mVtw4qMe+LC2ihpD7bGlsgvrWYpSvNBL3AhSRk9cnL/eiLgBBJ/StzwLbCTpmLTQFUPGYncQSon6/JnRCSn0GcDBGleh89H4BuBIQ6jwtasMOJkYjNePzFjUgqE9MwN/AlxvRRsSulgK6LeDghSGpkRhznPSrAlVuxPL4U4peKWiO6uaaG+yrEGdb1x60/FlfRxk1ohbB36FYNlGQXl7tOe0FDbt2PujN2iRzsV/mFWSllZS/GGkoQuJmgqeCZmeMeKQZzoA=="
   }
 }
