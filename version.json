@@ -1,16 +1,20 @@
 {
-  "version": "1.20.1",
-  "code": 1020011,
-  "socle": 8,
+  "version": "1.21.0",
+  "code": 1021010,
+  "socle": 9,
   "notes": [
-    "Un objet, un voyage : sources du tee-shirt et du cacao corrigées"
+    "Grande relecture : textes, chiffres et sources corrigés dans toutes les parties",
+    "Urgences : guides plus complets, appel en un appui, recherche qui comprend mieux",
+    "Bricolage : des dessins qui montrent exactement le bon geste",
+    "Un jeu coupé reprend là où tu l'avais laissé, et Retour ramène au bon endroit",
+    "Affichage revu en paysage, sur Mac et sur petit écran"
   ],
   "page": {
-    "sha256": "73b02994aa28071a7bdd33a16b4cd5721708715f444fadf26f43ca4cb6264221",
-    "signature": "Dfy/Stn4Ne+xPidoKOk2OgLfDj4rb6Ie1GuO54oNGVbU/kTnogwPpJ3evVmUmM6l7Edd5ix9vNWvKF0LTQXu17mK6NsnMTXTTwlI+Sw8vBrGXqFveKSw/oyhVkHou6zy0yxW7xthGIS3irlbYtJf+pARyn48LOYosicJbnNJ5dcp6JZ9NilkuNs24aElNxjgwx3hp0vviyB+NVSMV7WvyP7drshyZqpfESbfpM49F3kqkeVXXoF48iLRTzP1mg5FeY7LWDvp/ZbfG4BSGQwjwns0xrVFMn9lWD97Ylv3Krc8uadTILzjtpC5cmWX0XJTMInuahoA2MQQzKmXxxrITA=="
+    "sha256": "36c00a609a7551971fa768d689691c702664e4c0d622c554fa027472f6aaf7d2",
+    "signature": "Uqb9aESG3BQlxamzI/JbDssq2WKGMbVihyKif4ENYlD4coeDR7pfDIRsgf405/vQXCb7anrjaQTSHFwLnZzDVhRyaoLt+ISrPxqtxq7eAkkPCFWSFeN7UH9bGoDP5vqajYGUhq3+Ss0ftNd+xeR9VBp176VAO9P2o0CtH5N9uL2XT8wp38zeeb01CSHHtI6GiVbox2ZazTXXSDKBW/vqGO4Z97Cwa1IZjufTTD6ILIUCikRstFvv6+a5/IjjGW/exjtgMS93q9seM3wae9gFLBS9ryWLYj+6rrGwq85CO+u6ekCMUz62vbPy6y26dZ1o9jFIUiSRd/vvhy/84tv9EQ=="
   },
   "appli": {
-    "sha256": "2891e28b4071ba7601140625eb708bb7233ae52656ac95904cfb028413cd069b",
-    "signature": "aZXEI4dzMV1NqMKeeeGuZ2lR9AlUw6+gyF1o+ZqQfQFFdIJSKQvkt7toEXExaRNE7PmpFWhXWwhi76HX+WuKcAzyrT0EK98zHQuojLgWzyvj0TvQa3A9SFbRtA2mPa/VGemKz9jeyrrdpDtePrvVz0HahFGb+wNQtACgUjK0vy6HiTTTpLNyb7OJ0tnInH5k7VbKLvHx+MGp/cJwvxuMfL92WYooa6Zkvg5WnO6gDRiHBuDr5vfkDi77B2mOYMyKGFz14Ef9SxfsQYmKF608VxF3sLvjtCYJUICwSQRgCqXX+jY3++p085gFL3htH1iLe7HZLY2cyiMHrOf8zglb7A=="
+    "sha256": "857ff16e60bc0b6342a6cc985fa0a27c643d7d686108d6c8fb4113c2e511a936",
+    "signature": "cAWL/xYSS8TJvJM/YHgcJVK5awDH9sjxmnPK01KJ+HUgjcfpiRUwMNisWGuNPPmYxSJe6Vt3LRrorXfFfmJaauYxyJ5Bi1xeHNVM7EMc+NzjdY0aUiGcfA5TRRr7z2zAJ17fgARUGv7dQdewGCNNmKMPhqqbfpoXixp7xNtd+9YGqkd0LDQRJfvl3cRQY8lU19YmFtp/mxPMNP2HSl2IbXyo0r1E5qxAK3gMjYlnGXDbHEt2y3OPTYDSpL3QQTeougeVq51dLoOJbRUBIxFdT54XpkhAGQFEj5WVEdU5HQ7UqLSueYG/bdFQnlI5V95D69yS80hyGMAFawXCDElXxw=="
   }
 }
